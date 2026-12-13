@@ -456,6 +456,7 @@
 <option>District II Meetings &amp; Events</option>
 <option>School &amp; Student Outreach</option>
 <option>County Activities</option>
+<option>County Event Suggestion</option>
 <option>Sponsorship &amp; Partnerships</option>
 <option>Website &amp; Calendar Assistance</option>
 <option>Other</option>
@@ -475,6 +476,19 @@ const field=document.getElementById("other-inquiry-field");
 if(!topic||!other||!field)return;
 function updateOther(){const show=topic.value==="Other";field.hidden=!show;other.disabled=!show;other.required=show;if(!show)other.value="";}
 topic.addEventListener("change",updateOther);updateOther();
+// Event suggestion links from the County Explorer open this same form, preselecting context.
+const suggestedCounty=new URLSearchParams(window.location.search).get("suggestCounty");
+const districtCounties=["Durham","Franklin","Granville","Johnston","Orange","Person","Vance","Wake","Warren"];
+if(suggestedCounty && districtCounties.includes(suggestedCounty)){
+ const countySelect=document.getElementById("district-county");
+ const message=document.getElementById("district-message");
+ const intro=document.querySelector(".district-contact-frame .form-intro");
+ if(countySelect)countySelect.value=suggestedCounty;
+ topic.value="County Event Suggestion";
+ if(message)message.placeholder="Describe your "+suggestedCounty+" County event idea, proposed date, location, and professional benefit.";
+ if(intro)intro.textContent="Share your "+suggestedCounty+" County event suggestion using the form below.";
+ updateOther();
+}
 })();
 </script>
 </main>
