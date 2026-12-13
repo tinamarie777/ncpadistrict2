@@ -140,7 +140,7 @@
 <div class="btn-row"><a class="btn btn-gold" href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Join Today <span aria-hidden="true">→</span></a><a class="btn btn-outline" href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Explore Membership Benefits <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section aria-labelledby="events-title" class="events" id="events"><div class="wrap events-layout">
-<div class="events-summary"><span class="eyebrow">Upcoming Events</span><h2 id="events-title">Educate. Elevate. Engage.</h2><p>Join us for District II meetings, continuing education opportunities, and networking events designed to support professional growth and community engagement.</p><a class="btn btn-white" href="https://www.ncparalegal.org/education" rel="noopener noreferrer" target="_blank">View All Events <span aria-hidden="true">→</span></a></div>
+<div class="events-summary"><span class="eyebrow">Upcoming Events</span><h2 id="events-title">Educate. Elevate. Engage.</h2><p>Join us for District II meetings, continuing education opportunities, and networking events designed to support professional growth and community engagement.</p><a class="btn btn-white" href="events.html">View All Events <span aria-hidden="true">→</span></a></div>
 <div aria-label="Event categories. Select for additional information." class="event-cards" role="group">
 <button aria-pressed="false" class="event-card" data-event="meeting" type="button"><span class="event-date">Date to be announced</span><span class="event-type">Chapter Meeting</span><h3>District II Meetings</h3><span class="event-location">Location to be confirmed</span><span class="event-more">Learn More →</span></button>
 <button aria-pressed="false" class="event-card" data-event="education" type="button"><span class="event-date">Date to be announced</span><span class="event-type">Continuing Education</span><h3>CLE &amp; Professional Education</h3><span class="event-location">Details forthcoming</span><span class="event-more">Learn More →</span></button>
@@ -149,7 +149,7 @@
 </div></section>
 <section aria-labelledby="cta-title" class="cta" id="contact"><div class="wrap cta-inner">
 <div><h2 id="cta-title">Ready to Advance with District II?</h2><p>Join NCPA, stay informed, and take advantage of professional development, networking, and advocacy opportunities across our nine-county region.</p></div>
-<div class="btn-row"><a class="btn btn-gold" href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Join Today <span aria-hidden="true">→</span></a><a class="btn btn-outline" href="https://www.ncparalegal.org/contact-us" rel="noopener noreferrer" target="_blank">Contact District II <span aria-hidden="true">→</span></a></div>
+<div class="btn-row"><a class="btn btn-gold" href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Join Today <span aria-hidden="true">→</span></a><a class="btn btn-outline" href="director.html#contact">Contact NCPA <span aria-hidden="true">→</span></a></div>
 </div></section>
 </main>
 <footer aria-label="NCPA District II footer" class="footer"><div class="wrap footer-main">
@@ -195,7 +195,7 @@
  eventCards.forEach(card=>card.addEventListener('click',()=>{
   const selected=card.getAttribute('aria-pressed')==='true';eventCards.forEach(c=>c.setAttribute('aria-pressed','false'));
   if(selected){status.textContent='Event dates and venues will be posted once confirmed. Select a card for details.';return;}
-  card.setAttribute('aria-pressed','true');status.textContent=descriptions[card.dataset.event];
+  card.setAttribute('aria-pressed','true');status.textContent=descriptions[card.dataset.event]+' ';const calendarLink=document.createElement('a');calendarLink.href='events.html';calendarLink.textContent='View the Events Calendar →';calendarLink.style.cssText='color:#926520;font-weight:800;text-decoration:underline';status.appendChild(calendarLink);
  }));
  document.getElementById('copyright-year').textContent=new Date().getFullYear();
 })();
