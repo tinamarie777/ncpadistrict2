@@ -83,21 +83,38 @@
 }
 
 
-/* District II public contact form — white and metallic-gold styling */
-.district-contact{background:#fff;border-top:1px solid #d3b77c;padding:65px 0 74px}
-.district-contact-inner{display:grid;grid-template-columns:minmax(250px,.8fr) minmax(360px,1.3fr);gap:clamp(30px,6vw,85px);align-items:start}
+/* NCPA District II contact: approved logo, independent brand-free website form */
+.district-contact{background:#fff;border-top:1px solid #d6b881;padding:72px 0 80px}
+.district-contact-inner{display:grid;grid-template-columns:minmax(250px,.85fr) minmax(400px,1.12fr);gap:clamp(28px,5.5vw,82px);align-items:start}
 .district-contact .eyebrow{color:#94651f}
-.district-contact h2{font-size:clamp(34px,3.3vw,50px);margin:11px 0 18px}
-.district-contact p{font-size:15px;color:#47423a;line-height:1.8;max-width:500px}
-.district-contact .contact-email{font-weight:750;color:#815814;word-break:break-word}
-.district-contact .contact-email:hover{text-decoration:underline}
-.district-contact .contact-notice{font-size:12px;color:#716b62}
-.district-contact-frame{background:#fff;border:1px solid #d8bc85;border-top:5px solid #c99646;border-radius:7px;overflow:hidden;box-shadow:0 16px 45px rgba(45,28,6,.1)}
-.district-contact-frame .form-brand-header{background:#080808;border-bottom:1px solid #a87832;padding:19px 24px 17px;text-align:left}.district-contact-frame .form-brand-header img{display:block;width:min(270px,100%);height:auto;object-fit:contain;margin:0 0 8px}.district-contact-frame h3{font:700 21px/1.28 Georgia,"Times New Roman",serif;letter-spacing:-.015em;color:#e8bc6a;background:none;margin:0;padding:0}
-.district-contact-frame iframe{display:block;width:100%;height:730px;border:0;background:#fff}
-.district-contact-frame .fallback-link{display:block;padding:12px 20px;text-align:center;color:#785016;font-size:12px}
-@media(max-width:950px){.district-contact-inner{grid-template-columns:1fr}.district-contact-frame iframe{height:770px}}
-@media(max-width:620px){.district-contact{padding:45px 0}.district-contact-frame iframe{height:820px}}
+.district-contact h2{font:700 clamp(34px,3.5vw,50px)/1.08 Georgia,"Times New Roman",serif;margin:12px 0 18px}
+.district-contact p{font:15px/1.75 "Segoe UI",Arial,sans-serif;color:#47423a;max-width:560px}
+.district-contact .contact-email{font-weight:750;color:#815814;overflow-wrap:anywhere}
+.district-contact .contact-notice{color:#716b62;font-size:12px}
+.district-contact-visual{display:block;margin:28px 0 0;border:1px solid #a37637;border-radius:4px;overflow:hidden;max-width:550px;background:#0a0908;box-shadow:0 16px 40px rgba(24,16,5,.16)}
+.district-contact-visual img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:cover}
+.district-contact-visual figcaption{background:#10100f;color:#e9c47e;border-top:1px solid #8e642e;font:11px/1.4 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.09em;padding:13px 17px}
+.district-contact-frame{color:#fff;background:#090909;border:1px solid #c4984d;border-top:4px solid #ce9c47;border-radius:6px;overflow:hidden;box-shadow:0 18px 45px rgba(30,19,5,.16)}
+.district-contact-frame .form-brand-header{background:linear-gradient(115deg,#070707,#18140e);padding:27px 30px 22px;border-bottom:1px solid #806233}
+.district-contact-frame .form-brand-header img{display:block;width:min(315px,100%);height:auto;object-fit:contain;margin:0 0 16px}
+.district-contact-frame h3{font:700 25px/1.18 Georgia,"Times New Roman",serif;color:#f0c77a;margin:0 0 8px}
+.district-contact-frame .form-intro{color:#d5cabc;font:13px/1.5 "Segoe UI",Arial,sans-serif;margin:0}
+.district-contact-form{padding:29px 30px 32px;display:grid;gap:20px}
+.district-contact-form .field-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.district-contact-form .field{display:flex;flex-direction:column;gap:7px}
+.district-contact-form label{font:700 12px/1.45 "Segoe UI",Arial,sans-serif;color:#f2e8da;letter-spacing:.01em}
+.district-contact-form .required{color:#f1c66a}
+.district-contact-form input:not([type=hidden]),.district-contact-form select,.district-contact-form textarea{display:block;width:100%;min-width:0;border:1px solid #977840;border-radius:3px;background:#faf9f5;color:#242018;font:14px/1.45 "Segoe UI",Arial,sans-serif;padding:12px 13px}
+.district-contact-form select{min-height:45px}
+.district-contact-form input:focus-visible,.district-contact-form select:focus-visible,.district-contact-form textarea:focus-visible{outline:2px solid #f4c877;outline-offset:2px}
+.district-contact-form textarea{min-height:140px;resize:vertical}
+.district-contact-form .form-privacy{color:#cfc5b5;font:12px/1.6 "Segoe UI",Arial,sans-serif;margin:0}
+.district-contact-form .form-submit{width:100%;min-height:48px;border:1px solid #e4b35f;border-radius:3px;background:linear-gradient(115deg,#f5d688,#dca044);color:#15110a;font:800 12px "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.045em;cursor:pointer}
+.district-contact-form .form-submit:hover{filter:brightness(1.09)}
+.district-contact-form .email-fallback{font:13px/1.5 "Segoe UI",Arial,sans-serif;color:#e9c67e;text-decoration:underline;text-underline-offset:3px;justify-self:start}
+.district-contact-form .trap{position:absolute!important;left:-10000px!important;top:auto!important;width:1px;height:1px;overflow:hidden}
+@media(max-width:950px){.district-contact-inner{grid-template-columns:1fr}.district-contact-visual{max-width:680px}}
+@media(max-width:620px){.district-contact{padding:47px 0 55px}.district-contact-form{padding:23px 20px 26px}.district-contact-frame .form-brand-header{padding:22px 20px}.district-contact-form .field-row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -168,19 +185,64 @@
 <div class="btn-row"><a class="btn btn-gold" href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Join Today <span aria-hidden="true">→</span></a><a class="btn btn-outline" href="#contact-us">Contact NCPA <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section class="district-contact" id="contact-us" aria-labelledby="district-contact-title"><div class="wrap district-contact-inner">
-<div>
+<div class="district-contact-intro">
 <div class="eyebrow">Contact NCPA District II</div>
 <h2 id="district-contact-title">Connect With Our District.</h2>
-<p>Members, prospective members, paralegal students, educators, and professional partners may submit inquiries regarding membership, CPE programs, networking, county activities, school outreach, and District II initiatives.</p>
+<p>Members, prospective members, paralegal students, educators, and professional partners may submit inquiries about membership, CPE programs, networking, county activities, school outreach, and District II initiatives.</p>
 <p>For direct correspondence: <a class="contact-email" href="mailto:info@ncpadistrict2.org">info@ncpadistrict2.org</a>.</p>
-<p class="contact-notice">Please do not submit confidential client information, case records, or other sensitive personal information through this public form.</p>
+<p class="contact-notice">Do not include confidential client information, case records, or other sensitive personal information.</p>
+<figure class="district-contact-visual">
+<img src="https://www.jotform.com/uploads/ebonyangels1984/form_files/golden_legal_still_life_with_globe_and_hourglass-6b1e33e9bbe112.25197047.png" alt="Elegant black-and-gold legal still life featuring a globe, compass, law books, and hourglass" width="1672" height="941" loading="lazy" decoding="async">
+<figcaption>Educate · Elevate · Engage · Advance</figcaption>
+</figure>
 </div>
 <div class="district-contact-frame">
-<div class="form-brand-header"><img src="ncpa-balanced-logo.webp" alt="NCPA District II official homepage logo" width="1940" height="636" loading="lazy" decoding="async"><h3>District II — Member Inquiries</h3></div>
-<iframe src="https://form.jotform.com/263460902360048" style="width:100%;height:730px;border:none;" title="NCPA District II Member Inquiries Form" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-<a class="fallback-link" href="https://form.jotform.com/263460902360048" target="_blank" rel="noopener noreferrer">Open the inquiry form in a new window ↗</a>
+<div class="form-brand-header"><img src="ncpa-balanced-logo.webp" alt="Approved North Carolina Paralegal Association District II official logo" width="1940" height="636" loading="lazy" decoding="async"><h3>District II — Member Inquiries</h3><p class="form-intro">Use the form below to contact our district administration.</p></div>
+<form class="district-contact-form" action="https://formsubmit.co/info@ncpadistrict2.org" method="POST" accept-charset="UTF-8">
+<input type="hidden" name="_subject" value="NCPA District II - Website Member Inquiry">
+<input type="hidden" name="_next" value="https://tinamarie777.github.io/ncpadistrict2/thank-you.html">
+<input type="hidden" name="_template" value="table">
+<div class="trap" aria-hidden="true"><label for="contact-website">Leave this blank</label><input id="contact-website" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+<div class="field-row">
+<div class="field"><label for="district-first-name">First name <span class="required">*</span></label><input id="district-first-name" type="text" name="First Name" autocomplete="given-name" maxlength="80" required></div>
+<div class="field"><label for="district-last-name">Last name <span class="required">*</span></label><input id="district-last-name" type="text" name="Last Name" autocomplete="family-name" maxlength="80" required></div>
 </div>
+<div class="field"><label for="district-email">Email address <span class="required">*</span></label><input id="district-email" type="email" name="email" autocomplete="email" maxlength="180" required></div>
+<div class="field"><label for="district-county">County <span class="required">*</span></label>
+<select id="district-county" name="County" required><option value="">Select your county</option>
+<option>Durham</option><option>Franklin</option><option>Granville</option><option>Johnston</option><option>Orange</option><option>Person</option><option>Vance</option><option>Wake</option><option>Warren</option>
+<option>District-wide / Not applicable</option><option>Outside District II</option>
+</select></div>
+<div class="field"><label for="district-topic">Nature of inquiry <span class="required">*</span></label>
+<select id="district-topic" name="Inquiry Type" required>
+<option value="">Select an inquiry topic</option>
+<option>Membership &amp; Renewal</option>
+<option>CPE — Continued Paralegal Education</option>
+<option>Professional Networking</option>
+<option>District II Meetings &amp; Events</option>
+<option>School &amp; Student Outreach</option>
+<option>County Activities</option>
+<option>Sponsorship &amp; Partnerships</option>
+<option>Website &amp; Calendar Assistance</option>
+<option>Other</option>
+</select></div>
+<div class="field" id="other-inquiry-field" hidden><label for="district-other">Please specify your inquiry <span class="required">*</span></label><input id="district-other" type="text" name="Other Inquiry Details" maxlength="160" disabled></div>
+<div class="field"><label for="district-message">Message <span class="required">*</span></label><textarea id="district-message" name="message" maxlength="3000" rows="5" placeholder="Provide a brief description of your inquiry." required></textarea></div>
+<p class="form-privacy">For general association inquiries only. This form uses an external email-delivery service; do not send confidential client or case information.</p>
+<button class="form-submit" type="submit">Submit Inquiry →</button>
+<a class="email-fallback" href="mailto:info@ncpadistrict2.org?subject=NCPA%20District%20II%20Inquiry">Or contact us directly by email</a>
+</form></div>
 </div></section>
+<script>
+(function(){
+const topic=document.getElementById("district-topic");
+const other=document.getElementById("district-other");
+const field=document.getElementById("other-inquiry-field");
+if(!topic||!other||!field)return;
+function updateOther(){const show=topic.value==="Other";field.hidden=!show;other.disabled=!show;other.required=show;if(!show)other.value="";}
+topic.addEventListener("change",updateOther);updateOther();
+})();
+</script>
 </main>
 <footer aria-label="NCPA District II footer" class="footer"><div class="wrap footer-main">
 <div class="footer-brand"><a class="approved-footer-logo" href="#home" aria-label="NCPA District II — return to homepage"><img src="ncpa-balanced-logo.webp" width="1940" height="636" alt="NCPA — North Carolina Paralegal Association — District II" loading="lazy" decoding="async"></a><p>Serving paralegals across nine counties in north-central North Carolina: Durham, Franklin, Granville, Johnston, Orange, Person, Vance, Wake, and Warren.</p></div>
