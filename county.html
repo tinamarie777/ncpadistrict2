@@ -357,7 +357,7 @@ body{background:#f9f5ed}
 <div><h3>Shape Your County</h3><p>Suggest activities that matter to local members.</p></div>
 <div><h3>Events &amp; Updates</h3><p>County-specific announcements will appear when confirmed.</p></div>
 </div>
-<a class="suggest-event" id="suggest-event" href="index.html?suggestCounty=Durham#contact-us">SUGGEST A DURHAM EVENT <span aria-hidden="true">↗</span></a>
+<a class="suggest-event" id="suggest-event" href="index.html?suggestCounty=Durham#district-contact-frame">SUGGEST A DURHAM EVENT <span aria-hidden="true">↗</span></a>
 <a class="events-inline" id="events-inline" href="events.html?county=Durham">View Durham County Events &amp; Updates</a>
 </aside>
 </div>
@@ -417,7 +417,7 @@ function render(county){
  description.textContent='Find your professional community in '+county+'. Connect with paralegals, educators, and legal professionals who share your commitment to excellence.';
  index.textContent=String(position+1).padStart(2,'0')+' / 09';
  suggestion.firstChild.textContent='SUGGEST A '+county.toUpperCase()+' EVENT ';
- suggestion.href='index.html?suggestCounty='+encodeURIComponent(county)+'#contact-us';
+ suggestion.href='index.html?suggestCounty='+encodeURIComponent(county)+'#district-contact-frame';
  events.textContent='View '+county+' County Events & Updates';
  events.href='events.html?county='+encodeURIComponent(county);
  document.title=county+' County | NCPA District II';

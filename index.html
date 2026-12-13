@@ -337,6 +337,26 @@
   .district-contact-form .field-row{grid-template-columns:1fr}
 }
 
+/* County event suggestion deep-link: show the form header below the sticky navigation. */
+#district-contact-frame{scroll-margin-top:105px}
+.district-contact-form .event-suggestion-context{
+  padding:16px 18px;border:1px solid #d2a55f;border-left:4px solid #e4b456;border-radius:3px;
+  background:#201a13;color:#fff6e2
+}
+.district-contact-form .event-suggestion-context[hidden],
+.district-contact-form .email-fallback[hidden]{display:none!important}
+.district-contact-form .event-suggestion-context strong{
+  display:block;color:#f2d293;font:800 18px/1.35 Georgia,"Times New Roman",serif
+}
+.district-contact-form .event-suggestion-context p{
+  color:#f3e8d3;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;margin:8px 0 11px
+}
+.district-contact-form .event-suggestion-context a{
+  display:inline-block;color:#f2c777;font:800 12px/1.55 "Segoe UI",Arial,sans-serif;
+  text-decoration:underline;text-underline-offset:3px
+}
+@media(max-width:680px){#district-contact-frame{scroll-margin-top:82px}}
+
 </style>
 </head>
 <body>
@@ -430,9 +450,14 @@
 
 </figure>
 </div>
-<div class="district-contact-frame">
+<div class="district-contact-frame" id="district-contact-frame">
 <div class="form-brand-header"><img src="ncpa-balanced-logo.webp" alt="Approved North Carolina Paralegal Association District II official logo" width="1940" height="636" loading="lazy" decoding="async"><h3>District II — Member Inquiries</h3><p class="form-intro">Use the form below to contact our district administration.</p></div>
 <form class="district-contact-form" action="https://formsubmit.co/info@ncpadistrict2.org" method="POST" accept-charset="UTF-8">
+<div class="event-suggestion-context" id="event-suggestion-context" hidden>
+<strong id="event-suggestion-title">County Event Suggestion</strong>
+<p>Share your event concept, proposed location, potential date, and benefit to District II members.</p>
+<a id="event-suggestion-back" href="county.html?county=Durham">← Return to County Spotlight</a>
+</div>
 <input type="hidden" name="_subject" value="NCPA District II - Website Member Inquiry">
 <input type="hidden" name="_next" value="https://tinamarie777.github.io/ncpadistrict2/thank-you.html">
 <input type="hidden" name="_template" value="table">
@@ -476,17 +501,32 @@ const field=document.getElementById("other-inquiry-field");
 if(!topic||!other||!field)return;
 function updateOther(){const show=topic.value==="Other";field.hidden=!show;other.disabled=!show;other.required=show;if(!show)other.value="";}
 topic.addEventListener("change",updateOther);updateOther();
-// Event suggestion links from the County Explorer open this same form, preselecting context.
+// County Explorer sends members to this same form; no email application is opened.
 const suggestedCounty=new URLSearchParams(window.location.search).get("suggestCounty");
 const districtCounties=["Durham","Franklin","Granville","Johnston","Orange","Person","Vance","Wake","Warren"];
 if(suggestedCounty && districtCounties.includes(suggestedCounty)){
+ const form=document.querySelector(".district-contact-form");
  const countySelect=document.getElementById("district-county");
  const message=document.getElementById("district-message");
  const intro=document.querySelector(".district-contact-frame .form-intro");
+ const context=document.getElementById("event-suggestion-context");
+ const title=document.getElementById("event-suggestion-title");
+ const back=document.getElementById("event-suggestion-back");
+ const submit=form.querySelector(".form-submit");
+ const emailFallback=form.querySelector(".email-fallback");
+ const subject=form.querySelector('input[name="_subject"]');
+ const next=form.querySelector('input[name="_next"]');
  if(countySelect)countySelect.value=suggestedCounty;
  topic.value="County Event Suggestion";
- if(message)message.placeholder="Describe your "+suggestedCounty+" County event idea, proposed date, location, and professional benefit.";
- if(intro)intro.textContent="Share your "+suggestedCounty+" County event suggestion using the form below.";
+ if(message)message.placeholder="Describe your "+suggestedCounty+" County event idea, proposed date, location, and benefit to members.";
+ if(intro)intro.textContent="Complete this form to suggest an event for "+suggestedCounty+" County.";
+ if(context)context.hidden=false;
+ if(title)title.textContent=suggestedCounty+" County Event Suggestion";
+ if(back){back.href="county.html?county="+encodeURIComponent(suggestedCounty);back.textContent="← Return to "+suggestedCounty+" County Spotlight";}
+ if(submit)submit.textContent="Submit County Event Suggestion →";
+ if(emailFallback)emailFallback.hidden=true;
+ if(subject)subject.value="NCPA District II - "+suggestedCounty+" County Event Suggestion";
+ if(next)next.value="https://tinamarie777.github.io/ncpadistrict2/thank-you.html?county="+encodeURIComponent(suggestedCounty);
  updateOther();
 }
 })();
