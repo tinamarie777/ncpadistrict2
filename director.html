@@ -13,29 +13,17 @@
 .hero{position:relative;isolation:isolate;min-height:425px;display:flex;align-items:center;background:#090909 url("hero-scales-gavel-compass.webp") center 45%/cover no-repeat;color:white;border-bottom:3px solid #a8792d}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.82) 35%,rgba(0,0,0,.3) 67%,rgba(0,0,0,.07) 100%)}.hero-inner{padding:65px 0 72px}.back{display:inline-block;font-size:13px;color:#eec77b;text-decoration:none;margin-bottom:32px;font-weight:700}.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#ad7728;font-weight:800}.hero .eyebrow{color:#f0c674}.hero h1{font-size:clamp(42px,5.3vw,72px);color:#f9f8f3;margin:12px 0 5px;max-width:850px}.hero h1 span{color:#f0be64;display:block}.hero .subtitle{font-size:clamp(21px,2.3vw,29px);font-family:Georgia,serif;font-style:italic;color:#f4eadb;margin:10px 0 20px}.hero p{font-size:17px;max-width:640px;color:#f1ece5}.eyeline{height:2px;width:80px;background:linear-gradient(90deg,#dca84e,#f9d885);margin-top:25px}
 
 /* Approved horizontal executive portrait — live text and original headshot asset */
-.profile{padding:64px 0 70px;background:#fff}
-.executive-feature{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(240px,.7fr) minmax(0,1.55fr);align-items:center;gap:clamp(26px,4.4vw,70px);padding:clamp(22px,3.2vw,42px);border:2px solid #bc8739;background:radial-gradient(ellipse at 65% 40%,#22201d 0%,#0a0a0a 57%,#080808 100%);box-shadow:0 17px 43px rgba(24,13,3,.16);overflow:hidden;color:#fff}
-.executive-feature::before,.executive-feature::after{content:"";position:absolute;z-index:0;width:42%;height:85px;pointer-events:none;opacity:.95}
-.executive-feature::before{top:-18px;left:-22px;transform:rotate(-13deg);background:linear-gradient(180deg,transparent 10%,rgba(174,100,24,.12) 20%,#ffdf84 37%,#d28b2b 46%,rgba(250,192,77,.73) 53%,transparent 73%);clip-path:polygon(0 20%,100% 0,96% 39%,0 95%)}
-.executive-feature::after{bottom:-28px;right:-32px;transform:rotate(-13deg);background:linear-gradient(180deg,transparent 4%,rgba(174,100,24,.2) 19%,#f7d178 35%,#bd7820 46%,rgba(249,190,70,.64) 60%,transparent 83%);clip-path:polygon(0 38%,100% 0,100% 80%,8% 95%)}
-.executive-photo-frame{position:relative;z-index:1;margin:0;justify-self:center;width:min(100%,330px);aspect-ratio:0.87;border:6px solid transparent;border-radius:20px;background:linear-gradient(135deg,#f8db84,#bb7c2c 63%,#f8d78c) border-box;box-shadow:0 6px 24px rgba(0,0,0,.52);overflow:hidden}
-.executive-photo-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 23%;border-radius:13px;background:#fff}
-.executive-details{z-index:1;position:relative;min-width:0;text-align:center;padding:12px 0}
-.executive-details h2{font:700 clamp(32px,4.3vw,64px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.04em;color:#edc16e;margin:0 0 15px;white-space:normal}
-.executive-title{font:italic 400 clamp(21px,2.7vw,38px)/1.2 Georgia,"Times New Roman",serif;color:#fff9ed;margin:0 0 24px}
-.executive-rule{display:flex;align-items:center;justify-content:center;gap:13px;width:100%;max-width:620px;margin:0 auto 19px;color:#e0ac50}
-.executive-rule::before,.executive-rule::after{content:"";height:2px;flex:1;min-width:25px;background:linear-gradient(90deg,transparent,#e3b75c)}
-.executive-rule::after{transform:rotate(180deg)}
-.executive-rule svg{display:block;width:76px;height:76px;flex:none;overflow:visible}
-.executive-credentials{font:400 clamp(16px,1.65vw,22px)/1.45 Georgia,"Times New Roman",serif;color:#f5efe5;margin:0}
-.executive-credentials .bullet{color:#d4a151;padding:0 .22em}
-.profile-copy{max-width:1050px;margin:58px auto 0;padding:0 16px}
+/* Approved image-backed executive introduction: original full-width proof, no restyling of portrait */
+.profile{padding:48px 0 70px;background:#fff}
+.profile .wrap{max-width:1380px}
+.executive-banner{max-width:1160px;width:100%;margin:0 auto;padding:0;line-height:0;background:#0a0a0a}
+.executive-banner img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain;border:0;box-shadow:none}
+.profile-copy{max-width:1160px;margin:42px auto 0;padding:0 6px}
 .profile-copy h2{font-size:clamp(31px,3.1vw,47px);margin:9px 0 20px}
 .profile-copy p{font-size:16px;line-height:1.82;color:#514d47;max-width:1000px}
 .profile-copy p:last-child{margin-bottom:0}
 .gold-rule{width:44px;height:2px;background:#d9a04c;margin:25px 0}
-@media(max-width:1000px){.executive-feature{grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:26px}.executive-photo-frame{width:min(100%,285px)}.executive-details h2{font-size:clamp(30px,4vw,52px)}.executive-rule svg{width:59px;height:59px}}
-@media(max-width:700px){.profile{padding:38px 0 48px}.executive-feature{grid-template-columns:1fr;gap:19px;padding:24px 19px 30px}.executive-photo-frame{width:min(75%,300px);aspect-ratio:.91}.executive-details{padding:4px 0}.executive-details h2{font-size:clamp(31px,7.2vw,46px);margin-bottom:12px}.executive-title{font-size:clamp(20px,5.2vw,29px);margin-bottom:18px}.executive-credentials{font-size:clamp(15px,3.2vw,19px)}.executive-rule{max-width:470px}.profile-copy{padding:0;margin:38px auto 0}}
+@media(max-width:700px){.profile{padding:28px 0 47px}.executive-banner{width:100%}.profile-copy{margin:33px auto 0;padding:0}}
 
 .focus{background:#faf8f5;padding:60px 0 70px;border-block:1px solid #eee6d9}.section-heading{text-align:center;margin-bottom:36px}.section-heading h2{font-size:clamp(31px,3.3vw,48px);margin:9px 0 0}.focus-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.focus-card{border:1px solid #ddd1bc;border-top:4px solid #c29140;background:white;padding:28px 25px;min-height:232px;box-shadow:0 8px 25px rgba(43,29,13,.045)}.focus-card .number{font:700 13px Georgia,serif;color:#a47326;letter-spacing:.15em}.focus-card h3{font-size:24px;margin:18px 0 12px}.focus-card p{font-size:14px;color:#625c55;line-height:1.7;margin:0}/* Approved integrated regional representation, refined to match reviewed Gemini layout */
 .district{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#080909 0%,#0b0a09 54%,#090909 100%);color:#fff;padding:70px 0 72px;border-block:1px solid #705528}
@@ -98,15 +86,9 @@ h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.08;letter-spa
 </div></section>
 <main id="main">
 <section class="profile" aria-labelledby="profile-heading"><div class="wrap">
-<div class="executive-feature" aria-label="Tina Marie Harvey — Interim District II Director">
-<figure class="executive-photo-frame"><img src="tina-marie-harvey-black-blazer.webp" alt="Tina Marie Harvey, Interim District II Director, wearing a black blazer" width="192" height="192" loading="eager" decoding="async"></figure>
-<div class="executive-details">
-<h2>Tina Marie Harvey</h2>
-<p class="executive-title">Interim District II Director</p>
-<div class="executive-rule"><svg aria-hidden="true" viewBox="0 0 100 96" xmlns="http://www.w3.org/2000/svg" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="M50 10V73M36 23h28M50 13L41 20M50 13l9 7M20 75h60M29 80h42M50 25H18M50 25h32M19 25l-9 25h18L19 25Zm62 0-9 25h18L81 25Z"/><path d="M10 51c4 10 15 12 18 0M72 51c4 10 15 12 18 0"/><path d="M31 80c-14-9-19-23-20-36M69 80c14-9 19-23 20-36" stroke-width="1.5"/><path d="M27 70l-9-2m7-5-9-4m7-6-9-6m59 23 9-2m-7-5 9-4m-7-6 9-6" stroke-width="1.5"/></g><circle cx="50" cy="10" r="3.8" fill="currentColor"/><path d="M50 73v2" stroke="currentColor" stroke-width="3"/></svg></div>
-<p class="executive-credentials">MPA <span class="bullet" aria-hidden="true">•</span> North Carolina Certified Paralegal (NCCP)</p>
-</div>
-</div>
+<figure class="executive-banner">
+<img src="https://www.jotform.com/uploads/ebonyangels1984/form_files/tina_marie_harvey_executive_banner_approved-6b1e448d58e735.52470208.webp" alt="Tina Marie Harvey, Interim District II Director — MPA, North Carolina Certified Paralegal (NCCP). Executive black-and-metallic-gold banner with portrait, scales of justice and gold accents." width="2172" height="724" loading="eager" fetchpriority="high" decoding="async">
+</figure>
 <div class="profile-copy">
 <div class="eyebrow">District II Leadership</div>
 <h2 id="profile-heading">A Commitment to Professional Excellence</h2>
