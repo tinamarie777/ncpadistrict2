@@ -132,6 +132,9 @@
 .county-area .county-layout{display:grid;grid-template-columns:minmax(0,1.47fr) minmax(285px,.87fr);gap:21px 30px;align-items:center}
 .county-area .county-intro{grid-column:1/-1;text-align:center;padding:0 0 6px}
 .county-area .county-intro .eyebrow{display:block;color:#76501b;font:800 12px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;margin:0 0 9px}
+.county-area .county-intro .eyebrow::before,.county-area .county-intro .eyebrow::after{content:"";display:inline-block;vertical-align:middle;width:34px;height:2px;background:#b78a3d}
+.county-area .county-intro .eyebrow::before{margin:0 14px 3px 0}
+.county-area .county-intro .eyebrow::after{margin:0 0 3px 14px}
 .county-area .county-intro h2{font:700 clamp(39px,4.6vw,66px)/1.06 Georgia,"Times New Roman",serif;font-style:normal;letter-spacing:-.025em;margin:0;color:#12110f;text-wrap:balance}
 .county-area .county-intro h2 span,.county-area .county-intro h2 strong{display:block;font-weight:800}
 .county-area .county-intro h2 strong{color:#825418;font-size:.89em;letter-spacing:-.028em}
@@ -166,18 +169,24 @@
 .county-area .county-explore span{font-size:22px;color:#e9b657}
 .county-area .county-explore:hover,.county-area .county-explore:focus-visible{background:#332513;color:#fff}
 .county-area .county-navigation{grid-column:1/-1;min-width:0;margin:8px 0 0;padding:14px 0 7px;border-top:1px solid rgba(157,116,49,.29)}
-.county-area .county-list{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;width:100%}
+.county-area .county-list{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:9px;width:100%}
 .county-area .county-list .county-pick{
   position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-width:0;
-  min-height:46px;padding:8px 4px;border:0;border-right:1px solid #ae8c56;
-  color:#1d1914;background:transparent;text-align:center;white-space:normal;
+  min-height:49px;padding:10px 5px;border:1.5px solid #b78a42;border-radius:5px;
+  color:#22190f;background:linear-gradient(180deg,#fffdf7,#f5ebd9);text-align:center;white-space:normal;
+  box-shadow:0 2px 6px rgba(62,43,17,.08);
   font:850 clamp(10px,.95vw,13px)/1.25 "Segoe UI",Arial,sans-serif;letter-spacing:.015em;text-transform:uppercase;
+  transition:background .16s ease,color .16s ease,border-color .16s ease,box-shadow .16s ease;
 }
-.county-area .county-list .county-pick:last-child{border-right:0}
 .county-area .county-list .county-pick::before{content:none}
-.county-area .county-list .county-pick:hover,.county-area .county-list .county-pick:focus-visible{color:#73460c;background:rgba(221,173,90,.16)}
-.county-area .county-list .county-pick[aria-pressed="true"]{font-weight:900;color:#7c4b0c}
-.county-area .county-list .county-pick[aria-pressed="true"]::after{content:"";position:absolute;bottom:0;left:16%;right:16%;height:4px;background:linear-gradient(90deg,#9f641a,#e2b65d,#9f641a)}
+.county-area .county-list .county-pick:hover,.county-area .county-list .county-pick:focus-visible{
+  color:#fff8e8;background:#302215;border-color:#cda252;box-shadow:0 4px 12px rgba(68,43,10,.19)
+}
+.county-area .county-list .county-pick[aria-pressed="true"]{
+  font-weight:900;color:#f5cc75;background:#151310;border:2px solid #d1a456;
+  box-shadow:0 4px 12px rgba(40,25,6,.2);
+}
+.county-area .county-list .county-pick[aria-pressed="true"]::after{content:none}
 .county-area .county-all{margin:3px auto 0;padding:8px 0 0;border:0;text-align:center}
 .county-area .county-all .county-pick{display:inline-flex;justify-content:center;border:1px solid #b99357;border-radius:4px;padding:8px 18px;background:#f8efdF;color:#402a0f;font:800 11px/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .county-area .county-all .county-pick::before{content:none}
@@ -194,7 +203,6 @@
  .county-area .county-aside{padding-left:20px}
  .county-area .county-aside h3{font-size:clamp(32px,3.4vw,42px)}
  .county-area .county-list{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:8px}
- .county-area .county-list .county-pick:nth-child(5){border-right:0}
 }
 @media(max-width:760px){
  .county-area{padding:42px 0 61px}
@@ -215,10 +223,11 @@
  .county-area .county-map{height:clamp(350px,104vw,490px)}
  .county-area .county-shape text{font-size:18px}
  .county-area .county-aside h3{font-size:36px}
- .county-area .county-list{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:6px}
- .county-area .county-list .county-pick{font-size:11px;border-right:1px solid #ae8c56}
- .county-area .county-list .county-pick:nth-child(3n){border-right:0}
- .county-area .county-list .county-pick:nth-child(5){border-right:1px solid #ae8c56}
+ .county-area .county-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .county-area .county-list .county-pick{font-size:11px;min-height:47px;padding:9px 5px}
+ .county-area .county-intro .eyebrow::before,.county-area .county-intro .eyebrow::after{width:18px}
+ .county-area .county-intro .eyebrow::before{margin-right:7px}
+ .county-area .county-intro .eyebrow::after{margin-left:7px}
  .county-area .county-detail{padding:19px}
 }
 @media(prefers-reduced-motion:reduce){.county-area .county-shape path{transition:none}}
