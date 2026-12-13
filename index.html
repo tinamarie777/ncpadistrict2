@@ -90,10 +90,14 @@
 .district-contact h2{font:700 clamp(34px,3.5vw,50px)/1.08 Georgia,"Times New Roman",serif;margin:12px 0 18px}
 .district-contact p{font:15px/1.75 "Segoe UI",Arial,sans-serif;color:#47423a;max-width:560px}
 .district-contact .contact-email{font-weight:750;color:#815814;overflow-wrap:anywhere}
-.district-contact .contact-notice{color:#716b62;font-size:12px}
-.district-contact-visual{display:block;margin:28px 0 0;border:1px solid #a37637;border-radius:4px;overflow:hidden;max-width:550px;background:#0a0908;box-shadow:0 16px 40px rgba(24,16,5,.16)}
-.district-contact-visual img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:cover}
-.district-contact-visual figcaption{background:#10100f;color:#e9c47e;border-top:1px solid #8e642e;font:11px/1.4 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.09em;padding:13px 17px}
+/* Deliberately unframed crystal scales, visually lowered beneath contact introduction */
+.district-contact-visual{margin:clamp(78px,9vw,134px) auto 0;max-width:560px;background:transparent;text-align:center}
+.district-glass-scales{display:block;width:100%;height:auto;max-height:490px;overflow:visible;filter:drop-shadow(0 15px 12px rgba(123,90,46,.1))}
+.district-contact-visual figcaption{margin:7px auto 0;padding:15px 8px 0;border-top:1px solid #d3b787;color:#996b2e;font:700 11px/1.6 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.11em}
+.district-contact-disclaimer{grid-column:2;margin:-6px 0 0!important;padding:16px 0 0;border-top:1px solid #d5bd90;color:#696056!important;max-width:none!important;font:12px/1.65 "Segoe UI",Arial,sans-serif!important}
+.district-contact-disclaimer strong{color:#7e5a21}
+@media(max-width:950px){.district-contact-disclaimer{grid-column:1}.district-contact-visual{margin-top:50px;max-width:520px}}
+@media(max-width:620px){.district-contact-visual{margin-top:34px;max-width:420px}.district-glass-scales{max-height:none}}
 .district-contact-frame{color:#fff;background:#090909;border:1px solid #c4984d;border-top:4px solid #ce9c47;border-radius:6px;overflow:hidden;box-shadow:0 18px 45px rgba(30,19,5,.16)}
 .district-contact-frame .form-brand-header{background:linear-gradient(115deg,#070707,#18140e);padding:27px 30px 22px;border-bottom:1px solid #806233}
 .district-contact-frame .form-brand-header img{display:block;width:min(315px,100%);height:auto;object-fit:contain;margin:0 0 16px}
@@ -393,10 +397,66 @@
 <h2 id="district-contact-title">Connect With Our District.</h2>
 <p>Members, prospective members, paralegal students, educators, and professional partners may submit inquiries about membership, CPE programs, networking, county activities, school outreach, and District II initiatives.</p>
 <p>For direct correspondence: <a class="contact-email" href="mailto:info@ncpadistrict2.org">info@ncpadistrict2.org</a>.</p>
-<p class="contact-notice">Do not include confidential client information, case records, or other sensitive personal information.</p>
 <figure class="district-contact-visual">
-<img src="https://www.jotform.com/uploads/ebonyangels1984/form_files/golden_legal_still_life_with_globe_and_hourglass-6b1e33e9bbe112.25197047.png" alt="Elegant black-and-gold legal still life featuring a globe, compass, law books, and hourglass" width="1672" height="941" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='hero-scales-gavel-compass.webp'">
-<figcaption>Educate · Elevate · Engage · Advance</figcaption>
+<svg class="district-glass-scales" viewBox="0 0 900 740" role="img" aria-labelledby="glass-scales-title glass-scales-description" xmlns="http://www.w3.org/2000/svg">
+<title id="glass-scales-title">Crystal Glass Scales of Justice</title>
+<desc id="glass-scales-description">Balanced faceted crystal scales with delicate metallic gold trim, displayed as a refined symbol of justice.</desc>
+<defs>
+<linearGradient id="glass-gold" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#74501f"/><stop offset=".14" stop-color="#e7bf76"/><stop offset=".3" stop-color="#fff6d7"/><stop offset=".52" stop-color="#c58b3a"/><stop offset=".73" stop-color="#f9dc99"/><stop offset="1" stop-color="#8b5b22"/></linearGradient>
+<linearGradient id="glass-body" x1="0" x2=".95" y1=".14" y2="1"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".18" stop-color="#dbe9eb" stop-opacity=".37"/><stop offset=".4" stop-color="#fff" stop-opacity=".8"/><stop offset=".58" stop-color="#9abcc7" stop-opacity=".35"/><stop offset=".77" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#b5d1da" stop-opacity=".64"/></linearGradient>
+<linearGradient id="glass-bowl" x1=".15" y1="0" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".94"/><stop offset=".33" stop-color="#d9e7ea" stop-opacity=".48"/><stop offset=".65" stop-color="#fefefe" stop-opacity=".87"/><stop offset="1" stop-color="#a9c6d0" stop-opacity=".65"/></linearGradient>
+<radialGradient id="glass-halo"><stop stop-color="#f7e4ba" stop-opacity=".3"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="glass-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="glass-sparkle" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<ellipse cx="450" cy="395" rx="395" ry="310" fill="url(#glass-halo)"/>
+<ellipse cx="450" cy="706" rx="235" ry="14" fill="#967c54" opacity=".16" filter="url(#glass-shadow)"/>
+<!-- Faceted crystal finial -->
+<path d="M450 44 468 51 484 72 479 99 459 116 439 116 421 100 416 72 430 52Z" fill="url(#glass-body)" stroke="url(#glass-gold)" stroke-width="6"/>
+<path d="M450 44 438 76 450 99 468 51M438 76 416 72M438 76 421 100M450 99 479 99M450 99 459 116" fill="none" stroke="#b2cbd2" stroke-width="3" opacity=".72"/>
+<path d="M438 76 452 51 462 74 450 99Z" fill="#fff" opacity=".47"/>
+<ellipse cx="450" cy="123" rx="36" ry="8" fill="url(#glass-gold)"/>
+<path d="M428 132H472L469 170 456 184H443L431 170Z" fill="url(#glass-body)" stroke="url(#glass-gold)" stroke-width="6"/>
+<path d="M446 134V180M459 134V180" stroke="#fff" opacity=".8" stroke-width="5"/>
+<!-- Balanced glass beam -->
+<path d="M451 180C374 183 289 205 204 214 169 217 149 210 138 201 121 187 133 170 145 177 152 181 151 189 143 192 175 205 210 196 244 189 309 170 383 157 451 163 519 157 593 170 658 189 692 196 727 205 759 192 751 189 750 181 757 177 769 170 781 187 764 201 753 210 733 217 698 214 613 205 528 183 451 180Z" fill="url(#glass-body)" stroke="url(#glass-gold)" stroke-width="8" stroke-linejoin="round"/>
+<path d="M187 198C298 198 352 166 451 173 550 166 604 198 714 198" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="5"/>
+<path d="M223 209C304 196 371 180 451 180 531 180 598 196 679 209" fill="none" stroke="#be923f" stroke-width="2" opacity=".68"/>
+<!-- Suspension rings -->
+<g fill="none" stroke="url(#glass-gold)" stroke-width="7"><circle cx="199" cy="224" r="12"/><circle cx="701" cy="224" r="12"/></g>
+<!-- Chain links as slender golden filaments -->
+<g fill="none" stroke="url(#glass-gold)" stroke-width="4.4" stroke-linecap="round">
+<path d="M193 235 113 452M205 235 292 452M199 235V458M695 235 608 452M707 235 787 452M701 235V458"/>
+</g>
+<g stroke="#fff8e9" stroke-width="1.6" opacity=".95" fill="none">
+<path d="M188 253 124 429M208 251 279 429M691 253 617 429M712 251 776 429"/>
+</g>
+<!-- Left crystal balance bowl -->
+<path d="M92 450Q199 479 309 450Q292 524 200 532Q108 523 92 450Z" fill="url(#glass-bowl)" stroke="url(#glass-gold)" stroke-width="6"/>
+<path d="M93 451Q200 483 307 451" fill="none" stroke="#fffaf0" stroke-width="7" opacity=".94"/>
+<path d="M102 461 159 512 195 475 237 517 295 465M159 512 200 532 237 517M195 475 200 532" stroke="#b3cbd4" stroke-width="3" opacity=".65" fill="none"/>
+<path d="M107 462Q134 500 190 513" fill="none" stroke="#fff" stroke-width="5" opacity=".82"/>
+<!-- Right crystal balance bowl -->
+<path d="M591 450Q701 479 808 450Q792 524 701 532Q608 523 591 450Z" fill="url(#glass-bowl)" stroke="url(#glass-gold)" stroke-width="6"/>
+<path d="M591 451Q701 483 808 451" fill="none" stroke="#fffaf0" stroke-width="7" opacity=".94"/>
+<path d="M606 465 663 516 701 475 743 514 792 463M663 516 701 532 743 514M701 475 701 532" stroke="#b3cbd4" stroke-width="3" opacity=".65" fill="none"/>
+<path d="M609 464Q631 503 691 514" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/>
+<!-- Crystal central pedestal -->
+<path d="M424 184H477L470 233Q463 260 469 300L482 512Q484 535 499 555L480 580H422L402 555Q418 535 419 512L432 301Q438 260 430 233Z" fill="url(#glass-body)" stroke="url(#glass-gold)" stroke-width="7"/>
+<path d="M446 211Q451 332 441 511L432 550M460 211Q457 360 466 513L476 553" fill="none" stroke="#fff" stroke-width="11" opacity=".8"/>
+<path d="M432 232 447 301 420 513 450 554 482 513 461 300 475 232" fill="none" stroke="#b1c8d4" stroke-width="3.2" opacity=".66"/>
+<ellipse cx="450" cy="557" rx="72" ry="18" fill="url(#glass-gold)"/>
+<ellipse cx="450" cy="565" rx="61" ry="13" fill="url(#glass-body)" stroke="#fff5d6" stroke-width="4"/>
+<!-- Stepped faceted crystal foundation -->
+<path d="M393 573H507L524 596H376Z" fill="url(#glass-body)" stroke="url(#glass-gold)" stroke-width="6"/>
+<path d="M370 592H530L584 661H316Z" fill="url(#glass-body)" stroke="url(#glass-gold)" stroke-width="8"/>
+<path d="M370 592 411 647 450 603 489 648 530 592M411 647 316 661M489 648 584 661M450 603V661" fill="none" stroke="#c3dce3" opacity=".73" stroke-width="4"/>
+<path d="M345 644Q449 621 555 644L584 661Q450 680 316 661Z" fill="#fcffff" opacity=".45" stroke="url(#glass-gold)" stroke-width="4"/>
+<path d="M318 660Q450 676 582 660" fill="none" stroke="#fff8e3" stroke-width="5"/>
+<!-- Facet glints -->
+<g fill="#fff"><circle cx="444" cy="64" r="3"/><circle cx="155" cy="193" r="2.5"/><circle cx="750" cy="196" r="2.5"/><circle cx="119" cy="462" r="3"/><circle cx="784" cy="463" r="3"/></g>
+</svg>
+<figcaption>Educate <span aria-hidden="true">·</span> Elevate <span aria-hidden="true">·</span> Engage <span aria-hidden="true">·</span> Advance</figcaption>
 </figure>
 </div>
 <div class="district-contact-frame">
@@ -431,10 +491,10 @@
 </select></div>
 <div class="field" id="other-inquiry-field" hidden><label for="district-other">Please specify your inquiry <span class="required">*</span></label><input id="district-other" type="text" name="Other Inquiry Details" maxlength="160" disabled></div>
 <div class="field"><label for="district-message">Message <span class="required">*</span></label><textarea id="district-message" name="message" maxlength="3000" rows="5" placeholder="Provide a brief description of your inquiry." required></textarea></div>
-<p class="form-privacy">For general association inquiries only. This form uses an external email-delivery service; do not send confidential client or case information.</p>
 <button class="form-submit" type="submit">Submit Inquiry →</button>
 <a class="email-fallback" href="mailto:info@ncpadistrict2.org?subject=NCPA%20District%20II%20Inquiry">Or contact us directly by email</a>
 </form></div>
+<p class="district-contact-disclaimer" role="note"><strong>Privacy notice:</strong> For general association inquiries only. This form uses an external email-delivery service. Do not include confidential client information, case records, or other sensitive personal information.</p>
 </div></section>
 <script>
 (function(){
