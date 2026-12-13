@@ -274,7 +274,7 @@
 <div class="county-aside-overline"><span>DISTRICT II</span></div>
 <h3>Your county.<br>Your community.</h3>
 <p class="county-spotlight-copy" id="county-spotlight-copy" aria-live="polite">Connect with paralegal professionals across District II, explore resources, and discover opportunities in Durham County.</p>
-<a class="county-explore" id="county-spotlight-link" href="events.html?county=Durham">EXPLORE DURHAM COUNTY <span aria-hidden="true">❯</span></a>
+<a class="county-explore" id="county-spotlight-link" href="county.html?county=Durham">EXPLORE DURHAM COUNTY <span aria-hidden="true">❯</span></a>
 </div>
 <nav class="county-navigation" aria-label="Choose your District II county">
 <div class="county-list" id="county-buttons" role="group" aria-label="District II counties"></div>
@@ -399,7 +399,7 @@ topic.addEventListener("change",updateOther);updateOther();
    spotlightCopy.textContent=isAll
      ? 'Connect with paralegal professionals throughout District II. Discover networking, education, events, and opportunities across all nine counties.'
      : 'Connect with paralegal professionals across District II, explore resources, and discover opportunities in '+activeCounty+' County.';
-   spotlightLink.href=isAll?'events.html':'events.html?county='+encodeURIComponent(activeCounty);
+   spotlightLink.href=isAll?'events.html':'county.html?county='+encodeURIComponent(activeCounty);
    spotlightLink.firstChild.textContent=isAll?'EXPLORE DISTRICT II EVENTS ':'EXPLORE '+activeCounty.toUpperCase()+' COUNTY ';
   }
   header.textContent=activeCounty==='District II'?'All Nine Counties':`${activeCounty} County`;
