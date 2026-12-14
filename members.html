@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="NCPA District II Member Hub: Explore your county, share event ideas, discover legal resources, and connect with the paralegal community." name="description"/>
+<meta content="#080808" name="theme-color"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>District II Member Hub | NCPA</title>
+<style>
+:root{--black:#090909;--deep:#111113;--ink:#191919;--ivory:#fbfaf8;--muted:#636363;--gold:#dca84e;--bright:#f3c86b;--line:#e3ddd4;--shadow:0 12px 40px rgba(0,0,0,.1);--wrap:1380px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;font:16px/1.55 'Segoe UI',Arial,sans-serif;background:#fff;color:var(--ink)}button,input{font:inherit}button{cursor:pointer}a{color:inherit}a:hover{text-decoration-color:var(--gold)}:focus-visible{outline:3px solid #ecb94f;outline-offset:3px}
+.wrap{width:min(calc(100% - 8vw),var(--wrap));margin:auto}.eyebrow{font-size:12px;letter-spacing:.18em;color:#9c681c;font-weight:800;text-transform:uppercase}.eyebrow:before{content:'';display:inline-block;vertical-align:middle;width:27px;height:2px;background:var(--gold);margin:0 12px 4px 0}h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.08;letter-spacing:-.025em}h1,h2,h3,p{margin-top:0}.btn{display:inline-flex;gap:15px;align-items:center;justify-content:center;min-height:46px;padding:11px 23px;border:1px solid var(--gold);border-radius:5px;font-size:13px;font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.01em;transition:background .22s,color .22s,transform .22s,border-color .22s;white-space:nowrap}.btn:hover{transform:translateY(-2px)}.btn-gold{color:#121212;background:linear-gradient(150deg,#f9db85,#eeb345 65%,#d18d2b);border-color:#e9b74d}.btn-gold:hover{background:#f9d785}.btn-outline{color:#fff;background:rgba(0,0,0,.35)}.btn-outline:hover{background:var(--gold);color:#111}.btn-white{color:#101010;background:transparent;border-color:#bc8028}.btn-white:hover{color:#101010;background:#f3d293}.btn-row{display:flex;gap:14px;flex-wrap:wrap}
+/* Association masthead */
+.site-header{position:relative;z-index:30;background:#080808;color:#fff;border-bottom:1px solid #9c7528}.header-inner{min-height:76px;display:flex;gap:25px;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:18px;text-decoration:none;flex-shrink:0}.brand img{width:178px;height:auto;object-fit:contain}.brand .brand-division{color:#f4cc75;font:bold 25px/1 Georgia,serif;letter-spacing:.105em;border-left:1px solid #a98236;padding-left:20px;white-space:nowrap}.nav{display:flex;align-items:center;gap:clamp(13px,2vw,29px)}.nav a{color:#f3f3f3;text-decoration:none;font-size:12px;font-weight:700;text-transform:uppercase;position:relative;white-space:nowrap;padding:10px 0}.nav a:hover,.nav a[aria-current="page"]{color:#f8d277}.nav a[aria-current="page"]:after{content:'';position:absolute;bottom:4px;left:0;right:0;height:2px;background:var(--gold)}.nav .join-nav{padding:10px 17px;color:#101010;background:linear-gradient(125deg,#fce395,#dba144);border-radius:4px}.nav .join-nav:hover{color:#101010;background:#fbe5ad}.menu-toggle{display:none;background:transparent;color:white;border:1px solid #897044;padding:8px 12px;border-radius:4px}
+/* Hero: original approved compass and gold gavel imagery */
+.hero{color:#fff;min-height:440px;display:flex;align-items:center;position:relative;isolation:isolate;background:#080809 url('hero-scales-gavel-compass.webp') center 44%/cover no-repeat;border-bottom:3px solid #aa7629}.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.71) 29%,rgba(0,0,0,.18) 57%,transparent 80%)}.hero-content{padding:52px 0 56px}.hero .eyebrow{color:#f7e5c0}.hero h1{max-width:700px;font-size:clamp(43px,5.3vw,75px);margin:7px 0 12px;color:#f1c46d}.hero h1 small{display:block;font-size:.64em;line-height:1.11;letter-spacing:-.017em;color:white;font-style:italic}.hero p{max-width:490px;color:#f4f2ed;font-size:18px;margin:18px 0 24px;line-height:1.52}
+/* Editorial mission */
+.mission{background:#fff;padding:39px 0 35px}.mission-inner{display:grid;grid-template-columns:.95fr 1.25fr;align-items:center;gap:54px}.mission h2{font-style:italic;font-size:clamp(30px,3vw,47px);margin:7px 0 0}.mission p{border-left:2px solid var(--gold);padding-left:34px;margin:10px 0;color:#343434;font-size:16px;line-height:1.75}.value-strip{color:#fff;background:#101011;border-top:1px solid #d2a050;border-bottom:2px solid #c59236}.value-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.value{padding:19px 11px;display:flex;gap:13px;align-items:center;justify-content:center;border-right:1px solid #9c712f}.value:last-child{border:0}.value .ico{font-size:26px;color:#edb647;line-height:1}.value strong{font-size:11px;line-height:1.25;letter-spacing:.018em;text-transform:uppercase}.value .small{display:block;font-size:13px;color:#f4d995}
+/* District geographic explorer */
+.county-area{background:#fff;padding:54px 0 50px}.county-layout{display:grid;grid-template-columns:minmax(235px,.8fr) minmax(375px,1.4fr) minmax(210px,.7fr);gap:30px;align-items:center}.county-intro h2{font-size:clamp(35px,3.1vw,51px);font-style:italic;margin:10px 0 17px}.county-intro p{color:#444;margin-bottom:25px}.map-frame{position:relative;min-width:0;background:radial-gradient(ellipse at center,#f8f6f1 0%,#f1f0ec 70%,#fff 100%);border:1px solid #ebe5db;border-radius:9px;padding:16px 20px 12px;box-shadow:0 6px 20px rgba(0,0,0,.05)}.county-map{width:100%;height:auto;max-height:415px;display:block}.county-shape{cursor:pointer}.county-shape path{fill:#e3bc68;stroke:#fff;stroke-width:3.2;vector-effect:non-scaling-stroke;stroke-linejoin:round;transition:fill .17s,stroke .17s}.county-shape:hover path,.county-shape:focus-visible path{fill:#f1ca76;stroke:#ab792b}.county-shape[data-active="true"] path{fill:#dba64c;stroke:#7b5c27}.county-shape text{font:bold 19px Arial,sans-serif;stroke:#f7f7f2;stroke-width:3px;paint-order:stroke;pointer-events:none;fill:#242424}.map-caption{text-align:center;color:#666;font-size:12px;margin-top:-5px}.county-aside{align-self:stretch;border-left:1px solid #d1a256;padding:18px 0 10px 26px}.county-aside h3{font-size:24px;font-style:italic;margin-bottom:15px}.county-list{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px}.county-pick{font-size:13px;white-space:nowrap;background:transparent;text-align:left;border:0;padding:7px 1px;display:flex;gap:7px;align-items:center}.county-pick:before{content:'◆';font-size:11px;color:#cc9233}.county-pick:hover,.county-pick[aria-pressed="true"]{color:#995f14;font-weight:700}.county-all{margin-top:12px;border-top:1px solid #e7e0d8;padding-top:11px}.county-detail{grid-column:1/-1;background:#151515;color:white;border:1px solid #c99843;border-radius:8px;padding:17px 25px;display:grid;grid-template-columns:1fr 2fr;align-items:start;gap:26px}.county-detail h3{font:700 23px Georgia,serif;color:#f4cc75;margin:0}.county-detail .detail-overline{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:#dbb66b}.county-detail .detail-links{display:flex;gap:8px;flex-wrap:wrap}.county-detail button{background:#242424;color:#fff;border:1px solid #715b39;padding:8px 14px;font-size:12px;border-radius:4px}.county-detail button:hover,.county-detail button[aria-selected="true"]{background:#d6a64d;color:#111}.county-detail .detail-content{font-size:13px;line-height:1.55;margin:9px 0 0;color:#eae8e3}.county-notice{font-size:11px;color:#777;line-height:1.55;text-align:center;grid-column:1/-1}
+/* Membership — gold accents and no people photography */
+.member{position:relative;color:#fff;background:#080808;isolation:isolate;border-top:2px solid #d1a050;border-bottom:2px solid #b0802a;padding:48px 0 44px;overflow:hidden}.member:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 12% 78%,rgba(190,137,49,.25),transparent 32%),radial-gradient(circle at 90% 18%,rgba(172,109,30,.22),transparent 29%)}.member:after{content:'';position:absolute;bottom:-13px;left:-5%;height:48px;width:110%;border-top:3px solid rgba(233,177,69,.72);border-radius:50%;transform:rotate(-1deg);pointer-events:none}.member h2{text-align:center;font-size:clamp(33px,3.35vw,49px);margin:0 0 10px}.member h2 em{color:#e9b455;font-weight:700}.member-lead{max-width:750px;text-align:center;color:#e6e2dd;font-size:15px;line-height:1.6;margin:0 auto 29px}.benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-bottom:27px}.benefit{border-right:1px solid #ac7a33;padding:0 24px;text-align:center}.benefit:last-child{border:0}.benefit .benefit-icon{width:47px;height:47px;color:#f0bd58;margin:0 auto 7px;stroke-width:1.75}.benefit h3{font-family:'Segoe UI',Arial,sans-serif;text-transform:uppercase;font-size:15px;letter-spacing:.01em;line-height:1.22;min-height:39px;margin:5px 0 8px}.benefit p{font-size:12px;line-height:1.5;color:#e3dfdb;margin:0}.member .btn-row{justify-content:center}
+/* Events — hover, keyboard focus or selection turns individual card black */
+.events{padding:58px 0;background:#faf9f7}.events-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:35px;align-items:stretch}.events h2{font-size:clamp(33px,3vw,46px);font-style:italic;margin:10px 0 15px}.events-summary p{font-size:14px;line-height:1.7;color:#444}.events-summary .btn{margin-top:6px}.event-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.event-card{appearance:none;display:block;text-decoration:none;color:inherit;width:100%;min-height:235px;text-align:left;border:1px solid #ded7cc;border-radius:8px;background:#fff;color:#171717;padding:22px;box-shadow:var(--shadow);transition:background .2s,color .2s,transform .2s,box-shadow .2s,border-color .2s;cursor:pointer}.event-card:hover,.event-card:focus-visible,.event-card[aria-pressed="true"]{background:#090909;color:#fff;border-color:#daa34a;box-shadow:0 15px 35px rgba(0,0,0,.2);transform:translateY(-4px)}.event-date{display:block;font:800 11px Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#9f6a16;margin-bottom:14px}.event-card:hover .event-date,.event-card:focus-visible .event-date,.event-card[aria-pressed="true"] .event-date{color:#f2c36b}.event-type{display:block;font:bold 10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.11em;color:#777;margin-bottom:8px}.event-card:hover .event-type,.event-card:focus-visible .event-type,.event-card[aria-pressed="true"] .event-type{color:#ddd}.event-card h3{font-size:23px;line-height:1.13;min-height:76px;margin:0 0 12px}.event-location{font-size:12px;color:#777;display:block}.event-card:hover .event-location,.event-card:focus-visible .event-location,.event-card[aria-pressed="true"] .event-location{color:#ddd}.event-more{display:inline-block;margin-top:22px;font-size:11px;font-weight:800;text-transform:uppercase;border-bottom:1px solid #ce9845;padding-bottom:2px}.event-card:hover .event-more,.event-card[aria-pressed="true"] .event-more{color:#f7cb78}.event-status{grid-column:2;min-height:24px;font-size:12px;color:#7b6c54;margin-top:3px}
+/* Concluding CTA and footer */
+.cta{padding:42px 0;color:#fff;background:#101010 url('footer-amber-marble.webp') center 42%/cover no-repeat;border-top:2px solid #ba8937;border-bottom:2px solid #ba8937}.cta-inner{display:grid;grid-template-columns:1.3fr 1fr;gap:35px;align-items:center}.cta h2{font-size:clamp(28px,3vw,42px);font-style:italic;margin-bottom:10px}.cta p{color:#f6f0e4;font-size:14px;margin:0;max-width:660px}.cta .btn-row{justify-content:flex-end}
+.footer{background:#070707;color:#fff;border-top:1px solid #b88936}.footer-main{padding:45px 0 31px;display:grid;grid-template-columns:1.25fr repeat(4,1fr);gap:23px}.footer-brand{padding-right:25px}.footer-brand img{width:168px;height:auto}.footer-brand p{font-size:12px;color:#e0dcd5;line-height:1.7;margin-top:12px}.footer-col{border-left:1px solid #916823;padding-left:25px}.footer-col h3{color:#e4b358;font:bold 17px Georgia,serif;text-transform:uppercase;letter-spacing:.01em;margin:3px 0 13px}.footer-col a{display:block;font-size:12px;text-decoration:none;color:#eee;margin:10px 0}.footer-col a:hover{color:#f5d17a;text-decoration:underline}.footer-bottom{border-top:1px solid #805a20;padding:15px 0;display:flex;gap:18px;justify-content:space-between;align-items:center;font-size:11px;color:#dcd8d3}.footer-motto{font-size:11px;color:#e9b650;text-transform:uppercase;letter-spacing:.13em;text-align:center;padding:14px 0;border-top:1px solid #735521}.footer-bottom a{color:#eee}
+/* Responsive layouts */
+@media(max-width:1200px){.brand .brand-division{font-size:20px}.brand img{width:145px}.nav{gap:14px}.nav a{font-size:11px}.county-layout{grid-template-columns:minmax(190px,.7fr) minmax(300px,1.35fr) minmax(180px,.8fr);gap:15px}.county-aside{padding-left:16px}.footer-main{gap:15px}.footer-col{padding-left:18px}}
+@media(max-width:950px){.menu-toggle{display:block}.header-inner{flex-wrap:wrap;padding:13px 0;min-height:70px}.nav{display:none;flex-basis:100%;flex-wrap:wrap;justify-content:flex-start;padding:12px 0}.nav.open{display:flex}.hero{min-height:390px}.value-grid{grid-template-columns:repeat(3,1fr)}.value:nth-child(3){border:0}.county-layout{grid-template-columns:1fr 1fr}.county-intro{grid-column:1/-1}.map-frame{grid-column:1}.county-aside{grid-column:2}.county-detail{grid-column:1/-1}.events-layout{grid-template-columns:1fr}.event-status{grid-column:1}.footer-main{grid-template-columns:repeat(3,1fr)}.footer-brand{grid-column:1/-1}.cta-inner{grid-template-columns:1fr}.cta .btn-row{justify-content:flex-start}}
+@media(max-width:680px){.wrap{width:min(calc(100% - 36px),var(--wrap))}.brand img{width:129px}.brand .brand-division{font-size:17px;padding-left:12px}.hero{min-height:440px;background-position:62% center}.hero:before{background:linear-gradient(90deg,rgba(0,0,0,.95),rgba(0,0,0,.75) 58%,rgba(0,0,0,.21))}.hero h1{font-size:45px}.hero-content{padding:40px 0}.hero p{font-size:16px;max-width:330px}.btn{white-space:normal;text-align:center}.mission-inner{grid-template-columns:1fr;gap:15px}.mission p{padding-left:18px}.value-grid{grid-template-columns:repeat(2,1fr)}.value:nth-child(3){border-right:1px solid #9c712f}.value:nth-child(2n){border-right:0}.value strong{font-size:10px}.value{padding:16px 8px}.county-area{padding:32px 0}.county-layout{grid-template-columns:1fr;gap:19px}.county-intro,.map-frame,.county-aside,.county-detail{grid-column:1}.county-aside{border-left:0;border-top:1px solid #cba055;padding:18px 0 0}.county-detail{grid-template-columns:1fr;gap:8px}.county-map{max-height:350px}.benefits{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 0}.benefit:nth-child(2){border-right:0}.benefit{padding:0 14px}.member{padding:34px 0}.event-cards{grid-template-columns:1fr}.event-card{min-height:185px}.event-card h3{min-height:auto}.events{padding:39px 0}.footer-main{grid-template-columns:1fr 1fr;gap:19px}.footer-brand{grid-column:1/-1}.footer-col{padding-left:15px}.footer-bottom{flex-direction:column;align-items:flex-start}.cta .btn-row{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;transform:none!important}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.ncpa-skip{position:absolute;left:12px;top:-60px;background:#f5ce76;color:#111;padding:10px 14px;z-index:9999}.ncpa-skip:focus{top:12px}
+
+
+/* Revised NCPA District II logo: enlarged original pillar, live District II beneath association name.
+   Both visible portions are CROPS of the same approved emblem asset, not new logos. */
+.logo-lockup { --logo-scale:1; display:flex; flex:0 0 auto; align-items:center; gap:calc(8px * var(--logo-scale)); min-width:0; text-decoration:none; color:#fff; }
+.logo-lockup .logo-pillar { display:block; position:relative; overflow:hidden; flex:none; width:calc(120px * var(--logo-scale)); height:calc(107px * var(--logo-scale)); }
+.logo-lockup .logo-pillar img { position:absolute; display:block; max-width:none; width:calc(369px * var(--logo-scale)); height:auto; left:calc(-18px * var(--logo-scale)); top:calc(-14px * var(--logo-scale)); }
+.logo-lockup .logo-copy { display:flex; flex:none; flex-direction:column; align-items:flex-start; width:calc(222px * var(--logo-scale)); min-width:0; }
+.logo-lockup .logo-wordmark { position:relative; display:block; overflow:hidden; width:calc(221px * var(--logo-scale)); height:calc(72px * var(--logo-scale)); }
+.logo-lockup .logo-wordmark img { position:absolute; display:block; max-width:none; width:calc(369px * var(--logo-scale)); height:auto; left:calc(-138px * var(--logo-scale)); top:calc(-30px * var(--logo-scale)); }
+.logo-lockup .logo-tagline { color:#f2efea; font:normal calc(10.25px * var(--logo-scale))/1.3 Georgia,'Times New Roman',serif; white-space:nowrap; margin-top:calc(-1px * var(--logo-scale)); }
+.logo-lockup .logo-district { color:#d9a04c; font:700 calc(15px * var(--logo-scale))/1.25 Arial, sans-serif; letter-spacing:.20em; white-space:nowrap; margin-top:calc(4px * var(--logo-scale)); }
+.site-header .header-inner { min-height:126px; }
+.site-header .brand { gap:calc(8px * var(--logo-scale)); }
+.footer .footer-logo { --logo-scale:.64; margin-bottom:12px; }
+.footer .footer-brand > .footer-logo + p { margin-top:12px; }
+@media (max-width:1200px){ .site-header .brand{--logo-scale:.78} .site-header .header-inner{min-height:105px} }
+@media (max-width:950px){ .site-header .brand{--logo-scale:.75} .site-header .header-inner{min-height:95px} }
+@media (max-width:680px){ .site-header .brand{--logo-scale:.58} .site-header .header-inner{min-height:80px;gap:8px} .menu-toggle{white-space:nowrap;font-size:12px;padding:7px} .footer .footer-logo{--logo-scale:.58} }
+
+/* APPROVED NOVEMBER 2026 NCPA DISTRICT II LOGO — preserve exact art and alignment */
+.site-header .brand.approved-brand {
+  display:block; flex:0 1 370px; width:370px; min-width:0; padding:0;
+}
+.site-header .brand.approved-brand img {
+  width:100%; max-width:100%; height:auto; display:block;
+  object-fit:contain; border:0;
+}
+.site-header .header-inner{min-height:126px;}
+.footer .approved-footer-logo{display:block;width:100%;max-width:265px;text-decoration:none;}
+.footer .approved-footer-logo img{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;}
+@media (max-width:1200px){
+ .site-header .brand.approved-brand{flex-basis:315px;width:315px;}
+ .site-header .header-inner{min-height:112px;}
+}
+@media (max-width:950px){
+ .site-header .brand.approved-brand{flex-basis:320px;width:320px;}
+ .site-header .header-inner{min-height:109px;}
+ .footer .approved-footer-logo{max-width:305px;}
+}
+@media (max-width:680px){
+ .site-header .brand.approved-brand{flex:0 1 min(72vw,285px);width:min(72vw,285px);}
+ .site-header .header-inner{min-height:92px;}
+ .footer .approved-footer-logo{max-width:265px;}
+}
+@media (max-width:380px){
+ .site-header .brand.approved-brand{flex-basis:225px;width:225px;}
+}
+
+
+/* NCPA District II contact: approved logo, independent brand-free website form */
+.district-contact{background:#fff;border-top:1px solid #d6b881;padding:72px 0 80px}
+.district-contact-inner{display:grid;grid-template-columns:minmax(250px,.85fr) minmax(400px,1.12fr);gap:clamp(28px,5.5vw,82px);align-items:start}
+.district-contact .eyebrow{color:#94651f}
+.district-contact h2{font:700 clamp(34px,3.5vw,50px)/1.08 Georgia,"Times New Roman",serif;margin:12px 0 18px}
+.district-contact p{font:15px/1.75 "Segoe UI",Arial,sans-serif;color:#47423a;max-width:560px}
+.district-contact .contact-email{font-weight:750;color:#815814;overflow-wrap:anywhere}
+.district-contact .contact-notice{color:#716b62;font-size:12px}
+.district-contact-visual{display:block;margin:28px 0 0;border:1px solid #a37637;border-radius:4px;overflow:hidden;max-width:550px;background:#0a0908;box-shadow:0 16px 40px rgba(24,16,5,.16)}
+.district-contact-visual img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:cover}
+.district-contact-visual figcaption{background:#10100f;color:#e9c47e;border-top:1px solid #8e642e;font:11px/1.4 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.09em;padding:13px 17px}
+.district-contact-frame{color:#fff;background:#090909;border:1px solid #c4984d;border-top:4px solid #ce9c47;border-radius:6px;overflow:hidden;box-shadow:0 18px 45px rgba(30,19,5,.16)}
+.district-contact-frame .form-brand-header{background:linear-gradient(115deg,#070707,#18140e);padding:27px 30px 22px;border-bottom:1px solid #806233}
+.district-contact-frame .form-brand-header img{display:block;width:min(315px,100%);height:auto;object-fit:contain;margin:0 0 16px}
+.district-contact-frame h3{font:700 25px/1.18 Georgia,"Times New Roman",serif;color:#f0c77a;margin:0 0 8px}
+.district-contact-frame .form-intro{color:#d5cabc;font:13px/1.5 "Segoe UI",Arial,sans-serif;margin:0}
+.district-contact-form{padding:29px 30px 32px;display:grid;gap:20px}
+.district-contact-form .field-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.district-contact-form .field{display:flex;flex-direction:column;gap:7px}
+.district-contact-form label{font:700 12px/1.45 "Segoe UI",Arial,sans-serif;color:#f2e8da;letter-spacing:.01em}
+.district-contact-form .required{color:#f1c66a}
+.district-contact-form input:not([type=hidden]),.district-contact-form select,.district-contact-form textarea{display:block;width:100%;min-width:0;border:1px solid #977840;border-radius:3px;background:#faf9f5;color:#242018;font:14px/1.45 "Segoe UI",Arial,sans-serif;padding:12px 13px}
+.district-contact-form select{min-height:45px}
+.district-contact-form input:focus-visible,.district-contact-form select:focus-visible,.district-contact-form textarea:focus-visible{outline:2px solid #f4c877;outline-offset:2px}
+.district-contact-form textarea{min-height:140px;resize:vertical}
+.district-contact-form .form-privacy{color:#cfc5b5;font:12px/1.6 "Segoe UI",Arial,sans-serif;margin:0}
+.district-contact-form .form-submit{width:100%;min-height:48px;border:1px solid #e4b35f;border-radius:3px;background:linear-gradient(115deg,#f5d688,#dca044);color:#15110a;font:800 12px "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.045em;cursor:pointer}
+.district-contact-form .form-submit:hover{filter:brightness(1.09)}
+.district-contact-form .email-fallback{font:13px/1.5 "Segoe UI",Arial,sans-serif;color:#e9c67e;text-decoration:underline;text-underline-offset:3px;justify-self:start}
+.district-contact-form .trap{position:absolute!important;left:-10000px!important;top:auto!important;width:1px;height:1px;overflow:hidden}
+@media(max-width:950px){.district-contact-inner{grid-template-columns:1fr}.district-contact-visual{max-width:680px}}
+@media(max-width:620px){.district-contact{padding:47px 0 55px}.district-contact-form{padding:23px 20px 26px}.district-contact-frame .form-brand-header{padding:22px 20px}.district-contact-form .field-row{grid-template-columns:1fr}}
+
+/* District II county homepage — high-contrast editorial redesign
+   Retains the original nine county paths, interactions, and NCPA header branding. */
+.county-area{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding:62px 0 78px;
+  background:
+   radial-gradient(ellipse at 48% 13%,rgba(255,255,255,.97),rgba(249,242,229,.91) 55%,rgba(239,227,207,.83) 100%),
+   repeating-linear-gradient(141deg,#fffdf9 0,#fffdf9 6px,#eadbc2 7px,#fffaf3 11px,#fffdf9 21px);
+  border-top:3px solid #b8893d;
+  border-bottom:5px solid #b37e2c;
+}
+.county-area::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.33;background:repeating-linear-gradient(161deg,transparent 0,transparent 210px,rgba(135,106,65,.12) 211px,transparent 213px,transparent 330px)}
+.county-area::after{content:"";position:absolute;left:-7%;right:-7%;bottom:-20px;height:47px;pointer-events:none;border-top:4px solid #d4a550;border-radius:50% 50% 0 0;background:linear-gradient(180deg,rgba(245,206,128,.45),rgba(247,233,203,0) 70%);transform:rotate(-.4deg)}
+.county-area .county-layout{display:grid;grid-template-columns:minmax(0,1.47fr) minmax(285px,.87fr);gap:21px 30px;align-items:center}
+.county-area .county-intro{grid-column:1/-1;text-align:center;padding:0 0 6px}
+.county-area .county-intro .eyebrow{display:block;color:#76501b;font:800 12px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;margin:0 0 9px}
+.county-area .county-intro .eyebrow::before,.county-area .county-intro .eyebrow::after{content:"";display:inline-block;vertical-align:middle;width:34px;height:2px;background:#b78a3d}
+.county-area .county-intro .eyebrow::before{margin:0 14px 3px 0}
+.county-area .county-intro .eyebrow::after{margin:0 0 3px 14px}
+.county-area .county-intro h2{font:700 clamp(39px,4.6vw,66px)/1.06 Georgia,"Times New Roman",serif;font-style:normal;letter-spacing:-.025em;margin:0;color:#12110f;text-wrap:balance}
+.county-area .county-intro h2 span,.county-area .county-intro h2 strong{display:block;font-weight:800}
+.county-area .county-intro h2 strong{color:#825418;font-size:.89em;letter-spacing:-.028em}
+.county-area .county-intro p{font:650 15px/1.55 "Segoe UI",Arial,sans-serif;color:#26211b;margin:16px 0 0}
+.county-area .map-frame{grid-column:1;min-width:0;padding:8px 5px 1px;border:0;background:transparent;border-radius:0;box-shadow:none}
+.county-area .county-map{display:block;width:100%;height:clamp(430px,47vw,610px);max-height:none;margin:0 auto;overflow:visible;filter:drop-shadow(0 13px 12px rgba(34,24,11,.23))}
+.county-area .county-shape{cursor:pointer}
+.county-area .county-shape path{
+  fill:#181716;stroke:#bc852f;stroke-width:2.6;stroke-linejoin:round;vector-effect:non-scaling-stroke;
+  transition:fill .18s ease,stroke .18s ease,filter .18s ease;
+}
+.county-area .county-shape text{
+  font:900 19px/1 "Segoe UI",Arial,sans-serif;fill:#fffdf7;
+  stroke:#10100f;stroke-width:3px;paint-order:stroke;pointer-events:none;
+  text-transform:uppercase;letter-spacing:.01em;
+}
+.county-area .county-shape:hover path,
+.county-area .county-shape:focus-visible path{fill:#383024;stroke:#ffdf93;stroke-width:3.6;filter:drop-shadow(0 0 6px rgba(226,159,49,.6))}
+.county-area .county-shape:hover text,.county-area .county-shape:focus-visible text{fill:#fffdf4}
+.county-area .county-shape[data-active="true"] path{
+  fill:url(#ncpa-selected-county-gold);stroke:#fff1b9;stroke-width:4;
+  filter:drop-shadow(0 0 9px rgba(222,153,44,.82));
+}
+.county-area .county-shape[data-active="true"] text{fill:#100c07;stroke:#f6d791;stroke-width:2.1}
+.county-area .map-caption{text-align:center;font:750 12px/1.45 "Segoe UI",Arial,sans-serif;color:#4f3b25;margin:0}
+.county-area .county-aside{grid-column:2;min-width:0;align-self:center;padding:22px 0 20px 32px;border-left:2px solid #b9812c}
+.county-area .county-aside-overline{display:flex;align-items:center;gap:15px;font:850 14px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:.22em;color:#29231c}
+.county-area .county-aside-overline::before,.county-area .county-aside-overline::after{content:"";display:block;width:38px;height:2px;background:#ad7929}
+.county-area .county-aside h3{font:800 clamp(34px,3.2vw,48px)/1.07 Georgia,"Times New Roman",serif;font-style:italic;letter-spacing:-.035em;color:#13100c;margin:24px 0 17px}
+.county-area .county-spotlight-copy{color:#191713;font:650 clamp(16px,1.4vw,20px)/1.55 "Segoe UI",Arial,sans-serif;max-width:480px;margin:0 0 28px}
+.county-area .county-explore{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;max-width:465px;min-height:61px;padding:12px 17px;background:#101010;border:3px double #dfa950;border-radius:5px;box-shadow:0 4px 0 rgba(107,75,30,.17),0 11px 20px rgba(30,22,12,.15);color:#fffaf0;text-decoration:none;text-align:center;font:850 clamp(12px,1.2vw,15px)/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:.045em}
+.county-area .county-explore span{font-size:22px;color:#e9b657}
+.county-area .county-explore:hover,.county-area .county-explore:focus-visible{background:#332513;color:#fff}
+.county-area .county-navigation{grid-column:1/-1;min-width:0;margin:8px 0 0;padding:14px 0 7px;border-top:1px solid rgba(157,116,49,.29)}
+.county-area .county-list{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:9px;width:100%}
+.county-area .county-list .county-pick{
+  position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-width:0;
+  min-height:49px;padding:10px 5px;border:1.5px solid #b78a42;border-radius:5px;
+  color:#22190f;background:linear-gradient(180deg,#fffdf7,#f5ebd9);text-align:center;white-space:normal;
+  box-shadow:0 2px 6px rgba(62,43,17,.08);
+  font:850 clamp(10px,.95vw,13px)/1.25 "Segoe UI",Arial,sans-serif;letter-spacing:.015em;text-transform:uppercase;
+  transition:background .16s ease,color .16s ease,border-color .16s ease,box-shadow .16s ease;
+}
+.county-area .county-list .county-pick::before{content:none}
+.county-area .county-list .county-pick:hover,.county-area .county-list .county-pick:focus-visible{
+  color:#fff8e8;background:#302215;border-color:#cda252;box-shadow:0 4px 12px rgba(68,43,10,.19)
+}
+.county-area .county-list .county-pick[aria-pressed="true"]{
+  font-weight:900;color:#f5cc75;background:#151310;border:2px solid #d1a456;
+  box-shadow:0 4px 12px rgba(40,25,6,.2);
+}
+.county-area .county-list .county-pick[aria-pressed="true"]::after{content:none}
+.county-area .county-all{margin:3px auto 0;padding:8px 0 0;border:0;text-align:center}
+.county-area .county-all .county-pick{display:inline-flex;justify-content:center;border:1px solid #b99357;border-radius:4px;padding:8px 18px;background:#f8efdF;color:#402a0f;font:800 11px/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.county-area .county-all .county-pick::before{content:none}
+.county-area .county-detail{grid-column:1/-1;display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.6fr);gap:16px 26px;align-items:start;background:#161412;border:1px solid #b48338;border-radius:7px;padding:22px 27px}
+.county-area .county-detail h3{font:800 25px/1.25 Georgia,"Times New Roman",serif;color:#f3ce83}
+.county-area .county-detail .detail-overline{font:850 11px/1.4 "Segoe UI",Arial,sans-serif;color:#ffde9e;letter-spacing:.12em}
+.county-area .county-detail button{color:#fff9eb;background:#332b22;border-color:#aa864c;font-weight:800;font-size:13px;min-height:37px}
+.county-area .county-detail button:hover,.county-area .county-detail button[aria-selected="true"]{color:#15110b;background:#edbd69;border-color:#f6d18d}
+.county-area .county-detail .detail-content{font:600 14px/1.7 "Segoe UI",Arial,sans-serif;color:#fff9ed;margin:10px 0 0}
+.county-area .county-notice{grid-column:1/-1;color:#493e2f;font:650 12px/1.6 "Segoe UI",Arial,sans-serif;text-align:center}
+@media(max-width:1030px){
+ .county-area .county-layout{grid-template-columns:minmax(0,1.2fr) minmax(250px,.9fr);gap:20px}
+ .county-area .county-map{height:clamp(395px,48vw,570px)}
+ .county-area .county-aside{padding-left:20px}
+ .county-area .county-aside h3{font-size:clamp(32px,3.4vw,42px)}
+ .county-area .county-list{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:8px}
+}
+@media(max-width:760px){
+ .county-area{padding:42px 0 61px}
+ .county-area .county-layout{grid-template-columns:1fr;gap:14px}
+ .county-area .county-intro,.county-area .map-frame,.county-area .county-aside,.county-area .county-navigation,.county-area .county-detail,.county-area .county-notice{grid-column:1}
+ .county-area .county-intro h2{font-size:clamp(32px,7vw,47px)}
+ .county-area .county-map{height:clamp(400px,88vw,555px)}
+ .county-area .county-aside{padding:22px 6px 17px;border-left:0;border-top:2px solid #b9812c;text-align:center}
+ .county-area .county-aside-overline{justify-content:center}
+ .county-area .county-spotlight-copy{margin:0 auto 24px}
+ .county-area .county-explore{margin:0 auto}
+ .county-area .county-navigation{margin:12px 0 0}
+ .county-area .county-detail{grid-template-columns:1fr}
+}
+@media(max-width:490px){
+ .county-area .county-intro .eyebrow{font-size:10px}
+ .county-area .county-intro h2{font-size:clamp(27px,7.8vw,38px)}
+ .county-area .county-map{height:clamp(350px,104vw,490px)}
+ .county-area .county-shape text{font-size:18px}
+ .county-area .county-aside h3{font-size:36px}
+ .county-area .county-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .county-area .county-list .county-pick{font-size:11px;min-height:47px;padding:9px 5px}
+ .county-area .county-intro .eyebrow::before,.county-area .county-intro .eyebrow::after{width:18px}
+ .county-area .county-intro .eyebrow::before{margin-right:7px}
+ .county-area .county-intro .eyebrow::after{margin-left:7px}
+ .county-area .county-detail{padding:19px}
+}
+@media(prefers-reduced-motion:reduce){.county-area .county-shape path{transition:none}}
+
+
+/* Final District II Contact configuration — approved Lady Justice and stronger readable type. */
+.district-contact{
+  background:#fff;
+  padding:62px 0 70px;
+}
+.district-contact-inner{
+  grid-template-columns:minmax(0,.84fr) minmax(440px,1.16fr);
+  column-gap:clamp(30px,5.2vw,84px);
+  row-gap:15px;
+  align-items:start;
+}
+.district-contact-intro{min-width:0}
+.district-contact .eyebrow{
+  font-size:12px;font-weight:850;letter-spacing:.095em;color:#825922;
+}
+.district-contact h2{
+  font:800 clamp(35px,3.5vw,50px)/1.08 Georgia,"Times New Roman",serif;
+  letter-spacing:-.025em;color:#111;margin:12px 0 19px;
+}
+.district-contact-intro>p{
+  font:600 15.5px/1.68 "Segoe UI",Arial,sans-serif;
+  color:#282623;max-width:560px;margin:0 0 17px;
+}
+.district-contact .contact-email{font-weight:800;color:#765018;text-decoration:underline;text-underline-offset:2px}
+.district-contact-visual{
+  display:block;width:100%;max-width:470px;
+  margin:32px 0 0;border:1.5px solid #b48237;border-radius:5px;
+  overflow:hidden;background:#f7efe2;box-shadow:0 16px 35px rgba(43,29,11,.18);
+}
+.district-contact-visual img{
+  width:100%;height:auto;aspect-ratio:1094/1437;object-fit:cover;
+  display:block;
+}
+.district-contact-visual figcaption{
+  background:#0b0b0b;color:#f4cc7f;
+  text-align:center;padding:12px 10px;
+  font:850 11px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:.10em;text-transform:uppercase;
+  border-top:1px solid #d0a258;
+}
+.district-contact-frame{
+  min-width:0;border:1px solid #c69b54;border-top:4px solid #d2a44d;
+  box-shadow:0 16px 36px rgba(29,19,7,.15);
+}
+.district-contact-frame .form-brand-header{
+  padding:25px 29px 19px;
+}
+.district-contact-frame .form-brand-header img{
+  width:min(290px,100%);margin:0 0 12px;
+}
+.district-contact-frame h3{
+  color:#f2ca7d;font:800 clamp(23px,2vw,28px)/1.18 Georgia,"Times New Roman",serif;
+  letter-spacing:-.01em;margin:0 0 8px;
+}
+.district-contact-frame .form-intro{
+  font:600 13px/1.55 "Segoe UI",Arial,sans-serif;color:#f0e7d7;
+}
+.district-contact-form{
+  padding:25px 28px 27px;gap:17px;
+}
+.district-contact-form label{
+  font:800 13px/1.35 "Segoe UI",Arial,sans-serif;color:#fff9ec;
+  letter-spacing:.01em;
+}
+.district-contact-form input:not([type=hidden]),
+.district-contact-form select,
+.district-contact-form textarea{
+  background:#fffdfa;border:1.5px solid #b99763;
+  color:#1b1915;font:600 15px/1.45 "Segoe UI",Arial,sans-serif;
+  padding:11px 13px;
+}
+.district-contact-form input::placeholder,.district-contact-form textarea::placeholder{
+  color:#57534c;opacity:1;font-weight:550;
+}
+.district-contact-form select{min-height:47px}
+.district-contact-form textarea{min-height:136px}
+.district-contact-form .form-submit{
+  min-height:52px;border-color:#edc579;color:#16100a;
+  font:900 13px/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:.065em;
+  background:linear-gradient(110deg,#f6d78c,#e2ad50);
+}
+.district-contact-form .email-fallback{
+  font:750 13px/1.5 "Segoe UI",Arial,sans-serif;color:#f4d58d;
+}
+.district-contact .district-contact-disclaimer{
+  grid-column:2;align-self:start;margin:0 0 0;
+  padding:3px 0 13px;border-bottom:1px solid #c69b54;
+  max-width:none;font:600 italic 13px/1.55 "Segoe UI",Arial,sans-serif;
+  color:#3d3428;
+}
+@media(max-width:950px){
+  .district-contact-inner{grid-template-columns:1fr;gap:24px}
+  .district-contact-visual{margin:30px auto 0;max-width:480px}
+  .district-contact .district-contact-disclaimer{grid-column:1;margin-top:-7px}
+}
+@media(max-width:620px){
+  .district-contact{padding:44px 0 56px}
+  .district-contact h2{font-size:clamp(35px,8vw,46px)}
+  .district-contact-intro>p{font-size:15px}
+  .district-contact-visual{max-width:430px;margin:26px auto 0}
+  .district-contact-frame .form-brand-header{padding:22px 19px}
+  .district-contact-form{padding:23px 19px 27px;gap:16px}
+  .district-contact-form .field-row{grid-template-columns:1fr}
+}
+
+/* County event suggestion deep-link: show the form header below the sticky navigation. */
+#district-contact-frame{scroll-margin-top:105px}
+.district-contact-form .event-suggestion-context{
+  padding:16px 18px;border:1px solid #d2a55f;border-left:4px solid #e4b456;border-radius:3px;
+  background:#201a13;color:#fff6e2
+}
+.district-contact-form .event-suggestion-context[hidden],
+.district-contact-form .email-fallback[hidden]{display:none!important}
+.district-contact-form .event-suggestion-context strong{
+  display:block;color:#f2d293;font:800 18px/1.35 Georgia,"Times New Roman",serif
+}
+.district-contact-form .event-suggestion-context p{
+  color:#f3e8d3;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;margin:8px 0 11px
+}
+.district-contact-form .event-suggestion-context a{
+  display:inline-block;color:#f2c777;font:800 12px/1.55 "Segoe UI",Arial,sans-serif;
+  text-decoration:underline;text-underline-offset:3px
+}
+@media(max-width:680px){#district-contact-frame{scroll-margin-top:82px}}
+
+
+/* District II Member Hub — public-facing member engagement. */
+.hub{--hg:#b7893f;--hb:#f1cf86;--hi:#191713;background:#fff;color:var(--hi)}
+.hub .hub-wrap{width:min(calc(100% - 7vw),1320px);margin:auto}
+.hub .hub-kicker{font:850 11px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;color:#94672d}
+.hub .hub-kicker:before{content:"";display:inline-block;width:30px;height:2px;vertical-align:middle;margin-right:12px;background:#b78a3d}
+.hub h1,.hub h2,.hub h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.025em}
+.hub .hub-button{display:inline-flex;justify-content:center;align-items:center;gap:14px;min-height:53px;padding:12px 22px;border:1.5px solid #c99b54;border-radius:3px;background:#151310;color:#fff8ec;text-decoration:none;font:850 12px/1.4 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.hub .hub-button:hover,.hub .hub-button:focus-visible{background:#43311a}
+.hub .hub-button.gold{color:#16120b;background:linear-gradient(115deg,#ffe4a2,#dfaa50);border-color:#e6bb6f}
+.hub .hub-button.gold:hover{background:#fff0c1}
+.hub .hub-hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:#0a0909 url('footer-amber-marble.webp') center/cover no-repeat;padding:76px 0 80px;border-bottom:4px solid #bb8b3d}
+.hub .hub-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(102deg,rgba(4,4,4,.97),rgba(10,9,8,.96) 54%,rgba(14,10,6,.77))}
+.hub .hub-hero-row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(275px,.63fr);align-items:center;gap:6%}
+.hub .hub-hero .hub-kicker{color:#f3d393}
+.hub .hub-hero h1{font:800 clamp(43px,5vw,72px)/1.04 Georgia,serif;color:#fff;margin:16px 0 19px}
+.hub .hub-hero h1 em{color:#e9bd6e;font-style:normal}
+.hub .hub-hero p{font:600 clamp(16px,1.4vw,19px)/1.7 "Segoe UI",Arial,sans-serif;color:#eee6d9;max-width:760px;margin:0 0 29px}
+.hub .hub-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hub .hub-hero .hub-button:last-child{background:transparent;color:#ffdf9f}
+.hub .hub-stat{border:1px solid #ad7c35;background:linear-gradient(150deg,rgba(31,25,17,.9),rgba(8,7,6,.96));padding:29px 27px;text-align:center;box-shadow:0 15px 30px rgba(0,0,0,.3)}
+.hub .hub-stat strong{display:block;font:800 75px/1 Georgia,serif;color:#f0cf87}
+.hub .hub-stat h2{color:#fff5df;font:850 13px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:7px 0 16px}
+.hub .hub-stat p{font:650 13px/1.7 "Segoe UI",Arial,sans-serif;color:#e7dfcf;margin:0;padding-top:17px;border-top:1px solid #8c672e}
+.hub .hub-shortcuts{background:#faf6ed;border-bottom:1px solid #e0caa5;padding:18px 0}
+.hub .hub-shortcuts nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.hub .hub-shortcuts a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 15px;min-height:65px;text-decoration:none;color:#241d13;background:white;border:1px solid #c6a877;border-radius:4px;font:850 13px/1.35 "Segoe UI",Arial,sans-serif}
+.hub .hub-shortcuts a:hover{background:#231b10;color:#f7dfaa}
+.hub .hub-shortcuts a span{font-size:21px;color:#b38237}
+.hub .hub-section{padding:69px 0 75px}
+.hub .hub-section-title{text-align:center;max-width:825px;margin:0 auto 33px}
+.hub .hub-section-title h2{font:800 clamp(34px,3.5vw,51px)/1.12 Georgia,serif;color:#18130d;margin:10px 0 14px}
+.hub .hub-section-title h2 em{color:#94682b;font-style:normal}
+.hub .hub-section-title p{font:650 15px/1.7 "Segoe UI",Arial,sans-serif;color:#49413a;margin:0}
+.hub .hub-counties{background:linear-gradient(125deg,#fffcf7,#f6f0e5);border-bottom:1px solid #d9c39f}
+.hub .hub-county-row{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:31px}
+.hub .hub-county-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hub .hub-county-btn{min-height:77px;cursor:pointer;background:#fffdf7;color:#241c12;border:1.5px solid #bc8e48;border-radius:5px;font:850 clamp(11px,1.05vw,15px)/1.35 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.025em;padding:12px 5px;box-shadow:0 4px 12px rgba(65,44,14,.08)}
+.hub .hub-county-btn:hover,.hub .hub-county-btn:focus-visible{background:#3c301d;color:#fff2d8}
+.hub .hub-county-btn[aria-pressed=true]{background:#151310;color:#f6cf83;border:2px solid #d6a651;box-shadow:0 6px 17px rgba(36,27,9,.22)}
+.hub .hub-help{font:650 13px/1.65 "Segoe UI",Arial,sans-serif;color:#5b5144;margin:17px 0 0}
+.hub .hub-spotlight{display:flex;flex-direction:column;padding:29px 30px;background:#141310;border:1.5px solid #af823e;color:#fff;box-shadow:0 14px 30px rgba(30,20,8,.14)}
+.hub .hub-spotlight .hub-kicker{color:#efcd85}
+.hub .hub-spotlight h3{font:800 clamp(33px,3.2vw,46px)/1.13 Georgia,serif;color:#f5cf84;margin:13px 0}
+.hub .hub-spotlight p{font:600 15px/1.7 "Segoe UI",Arial,sans-serif;color:#ece6dc;margin:0 0 23px}
+.hub .hub-spotlight .hub-button{align-self:flex-start}
+.hub .hub-spotlight-links{display:flex;gap:17px;flex-wrap:wrap;margin-top:auto;padding-top:21px}
+.hub .hub-spotlight-links a{color:#f9dba5;text-underline-offset:4px;font:850 12px/1.4 "Segoe UI",Arial,sans-serif}
+.hub .hub-opportunities{background:#fff}
+.hub .hub-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+.hub .hub-card{display:flex;flex-direction:column;min-height:264px;padding:24px 21px;background:#fbf9f4;border:1px solid #decbac;border-top:4px solid #af7b33;box-shadow:0 9px 21px rgba(35,27,12,.05)}
+.hub .hub-number{width:43px;height:43px;display:grid;place-items:center;background:#f5e8d2;color:#845720;border:1px solid #c8a165;border-radius:50%;font:800 17px Georgia,serif;margin-bottom:15px}
+.hub .hub-card h3{font:800 23px/1.14 Georgia,serif;margin:0 0 11px;color:#16110d}
+.hub .hub-card p{font:600 13px/1.65 "Segoe UI",Arial,sans-serif;color:#4d463e;margin:0 0 17px}
+.hub .hub-card a{margin-top:auto;color:#80501c;font:850 12px/1.35 "Segoe UI",Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;text-transform:uppercase;letter-spacing:.05em}
+.hub .hub-growth{background:#f9f5ec;border-top:1px solid #e7d4b1;border-bottom:1px solid #d6bc93}
+.hub .hub-growth-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.8fr);gap:45px;align-items:center}
+.hub .hub-growth h2{font:800 clamp(34px,3vw,47px)/1.12 Georgia,serif;color:#16120e;margin:10px 0 16px}
+.hub .hub-growth p{font:600 15px/1.7 "Segoe UI",Arial,sans-serif;color:#49413a;max-width:680px;margin:0 0 20px}
+.hub .hub-featurelinks{display:grid;gap:10px}
+.hub .hub-featurelinks a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid #c6a677;color:#211b15;text-decoration:none;padding:14px 17px;min-height:52px;font:800 13px/1.4 "Segoe UI",Arial,sans-serif}
+.hub .hub-featurelinks a:hover{background:#282014;color:#fff3db}
+.hub .hub-share{background:#101010;padding:69px 0 76px;border-bottom:4px solid #ba8c42;color:#fff}
+.hub .hub-share-row{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);gap:50px;align-items:center}
+.hub .hub-share .hub-kicker{color:#f0c979}
+.hub .hub-share h2{color:#fff;font:800 clamp(34px,3.3vw,48px)/1.1 Georgia,serif;margin:13px 0 16px}
+.hub .hub-share h2 em{color:#e9b864;font-style:normal}
+.hub .hub-share p{font:600 15px/1.7 "Segoe UI",Arial,sans-serif;color:#e9e2d8;max-width:630px;margin:0}
+.hub .hub-share-panel{background:linear-gradient(125deg,#28231c,#161310);border:1px solid #b38849;padding:27px}
+.hub .hub-share-panel strong{display:block;color:#f2d295;font:800 23px/1.25 Georgia,serif;margin-bottom:11px}
+.hub .hub-share-panel p{font-size:13px;margin:0 0 19px}
+.hub #hub-copy-status{min-height:24px;color:#ffe0aa;font-size:12px;padding-top:11px}
+.hub .hub-disclaimer{text-align:center;background:#fff;color:#675a49;font:650 12px/1.6 "Segoe UI",Arial,sans-serif;padding:16px 14px}
+@media(min-width:951px) and (max-width:1210px){.site-header .header-inner{gap:12px}.site-header .brand img{width:132px}.site-header .nav{gap:9px}.site-header .nav a{font-size:10px}.site-header .nav .join-nav{padding:9px 11px}}
+@media(max-width:970px){.hub .hub-hero-row,.hub .hub-growth-row,.hub .hub-share-row{grid-template-columns:1fr;gap:27px}.hub .hub-stat{max-width:480px}.hub .hub-county-row{grid-template-columns:1fr}.hub .hub-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hub .hub-shortcuts nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.hub .hub-hero{padding:51px 0 57px}.hub .hub-hero h1{font-size:clamp(36px,9vw,53px)}.hub .hub-section{padding:49px 0 55px}.hub .hub-cards{gap:12px}.hub .hub-county-row{gap:20px}.hub .hub-spotlight{padding:25px}.hub .hub-card{min-height:255px}}
+@media(max-width:460px){.hub .hub-wrap{width:min(calc(100% - 30px),1320px)}.hub .hub-county-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.hub .hub-cards{grid-template-columns:1fr}.hub .hub-card{min-height:0}.hub .hub-shortcuts a{font-size:12px;padding:12px}.hub .hub-actions{display:grid;grid-template-columns:1fr}.hub .hub-actions .hub-button{width:100%}.hub .hub-share-panel .hub-button{width:100%}}
+
+</style>
+</head>
+<body>
+<a class="ncpa-skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a aria-label="North Carolina Paralegal Association, District II — Home" class="brand approved-brand" href="index.html#home"><img src="ncpa-balanced-logo.webp" width="1940" height="636" alt="NCPA — North Carolina Paralegal Association — District II, pillar and balanced scales" decoding="async" fetchpriority="high"></a>
+<button aria-controls="main-navigation" aria-expanded="false" class="menu-toggle" id="mobile-menu" type="button">☰ Menu</button>
+<nav aria-label="Primary navigation" class="nav" id="main-navigation">
+<a href="index.html#home">Home</a><a href="index.html#mission">About</a><a href="director.html">Director</a><a href="index.html#membership">Membership</a><a href="members.html" aria-current="page">Member Hub</a><a href="events.html">Events</a><a href="resources.html">Resources</a><a href="index.html#contact-us">Contact</a><a class="join-nav" href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Join NCPA ↗</a>
+</nav>
+</div>
+</header>
+
+<main class="hub" id="main">
+<section class="hub-hero" aria-labelledby="hub-title"><div class="hub-wrap hub-hero-row">
+<div><span class="hub-kicker">North Carolina Paralegal Association · District II</span><h1 id="hub-title">Your District.<br>Your Profession.<br><em>Your Community.</em></h1><p>Welcome to the District II Member Hub—your destination for county connections, professional development, district events, and meaningful opportunities to participate.</p>
+<div class="hub-actions"><a class="hub-button gold" href="#county-connection">Find Your County ↗</a><a class="hub-button" href="events.html">Explore Events ↗</a></div></div>
+<aside class="hub-stat"><strong>09</strong><h2>North Carolina Counties</h2><p>Durham · Franklin · Granville · Johnston · Orange · Person · Vance · Wake · Warren</p></aside>
+</div></section>
+<div class="hub-shortcuts"><nav class="hub-wrap" aria-label="Quick member access">
+<a href="#county-connection">Explore Your County <span aria-hidden="true">›</span></a>
+<a href="events.html">Events &amp; Updates <span aria-hidden="true">›</span></a>
+<a href="resources.html">Professional Resources <span aria-hidden="true">›</span></a>
+<a href="index.html#contact-us">Contact District II <span aria-hidden="true">›</span></a>
+</nav></div>
+<section class="hub-section hub-counties" id="county-connection" aria-labelledby="county-title"><div class="hub-wrap">
+<div class="hub-section-title"><span class="hub-kicker">District II County Connections</span><h2 id="county-title">Nine Counties. <em>One Community.</em></h2><p>Choose your county to explore local professional connections, approved activities, and ways to contribute to District II.</p></div>
+<div class="hub-county-row"><div>
+<div class="hub-county-buttons" role="group" aria-label="Select your District II county"><button class="hub-county-btn" type="button" data-county="Durham" aria-pressed="true">Durham</button>
+<button class="hub-county-btn" type="button" data-county="Franklin" aria-pressed="false">Franklin</button>
+<button class="hub-county-btn" type="button" data-county="Granville" aria-pressed="false">Granville</button>
+<button class="hub-county-btn" type="button" data-county="Johnston" aria-pressed="false">Johnston</button>
+<button class="hub-county-btn" type="button" data-county="Orange" aria-pressed="false">Orange</button>
+<button class="hub-county-btn" type="button" data-county="Person" aria-pressed="false">Person</button>
+<button class="hub-county-btn" type="button" data-county="Vance" aria-pressed="false">Vance</button>
+<button class="hub-county-btn" type="button" data-county="Wake" aria-pressed="false">Wake</button>
+<button class="hub-county-btn" type="button" data-county="Warren" aria-pressed="false">Warren</button></div>
+<p class="hub-help">Select a county to update the spotlight. Events and announcements are displayed only when confirmed.</p>
+</div>
+<article class="hub-spotlight" aria-label="County spotlight">
+<span class="hub-kicker">Your County Spotlight</span><h3 id="hub-county-name">Durham County</h3>
+<p id="hub-county-description">Find your professional community in Durham County. Explore the county spotlight and participate in District II opportunities.</p>
+<a class="hub-button gold" id="hub-county-link" href="county.html?county=Durham">Explore Durham County ↗</a>
+<div class="hub-spotlight-links"><a id="hub-suggest-link" href="index.html?suggestCounty=Durham#contact-us">Suggest an Event</a><a id="hub-events-link" href="events.html?county=Durham">View Events &amp; Updates</a></div>
+</article></div></div></section>
+<section class="hub-section hub-opportunities" id="opportunities" aria-labelledby="opportunity-title"><div class="hub-wrap">
+<div class="hub-section-title"><span class="hub-kicker">Your Next Professional Connection</span><h2 id="opportunity-title">Explore. Connect. <em>Grow.</em></h2><p>Whether you are a student, new member, or experienced paralegal, discover ways to strengthen your professional community.</p></div>
+<div class="hub-cards">
+<article class="hub-card"><span class="hub-number">01</span><h3>Events &amp; Networking</h3><p>Find confirmed district activities and opportunities to meet fellow legal professionals.</p><a href="events.html">View Events Calendar ↗</a></article>
+<article class="hub-card"><span class="hub-number">02</span><h3>Professional Development</h3><p>Explore CPE information, certification resources, schools, research tools, and associations.</p><a href="resources.html">Explore Resources ↗</a></article>
+<article class="hub-card"><span class="hub-number">03</span><h3>Share Your Voice</h3><p>Suggest an activity, share an achievement, or ask about an initiative in your county.</p><a href="index.html#contact-us">Contact District II ↗</a></article>
+<article class="hub-card"><span class="hub-number">04</span><h3>Membership &amp; Leadership</h3><p>Learn about NCPA membership and opportunities to help advance the profession.</p><a href="https://www.ncparalegal.org/join-us" target="_blank" rel="noopener noreferrer">Join NCPA ↗</a></article>
+</div></div></section>
+<section class="hub-section hub-growth" aria-labelledby="growth-title"><div class="hub-wrap hub-growth-row">
+<div><span class="hub-kicker">Education &amp; Career Development</span><h2 id="growth-title">Advance Your Skills.<br>Expand Your Network.</h2><p>Find trusted associations, professional education, certification information, and legal research resources. National and North Carolina certifications have separate requirements.</p><a class="hub-button" href="resources.html">Open the Resource Center ↗</a></div>
+<div class="hub-featurelinks" aria-label="Featured professional resources">
+<a href="https://nala.org/" rel="noopener noreferrer" target="_blank">NALA · The Paralegal Association <span>↗</span></a>
+<a href="https://www.ncbar.gov/paralegal-certification/" rel="noopener noreferrer" target="_blank">NC State Bar · Paralegal Certification <span>↗</span></a>
+<a href="resources.html">District II Resource Center <span>↗</span></a>
+</div>
+</div></section>
+<section class="hub-share" aria-labelledby="share-title"><div class="hub-wrap hub-share-row">
+<div><span class="hub-kicker">Stay Connected</span><h2 id="share-title">Our District Grows <em>Stronger Together.</em></h2><p>Invite a colleague, student, or fellow paralegal professional to explore District II. Share this public Member Hub to connect them with county information and professional opportunities.</p></div>
+<div class="hub-share-panel"><strong>Share the Member Hub</strong><p>Copy the public link to send in an email, newsletter, or professional networking message.</p><button class="hub-button gold" type="button" id="hub-copy">Copy Member Hub Link ↗</button><div id="hub-copy-status" role="status" aria-live="polite"></div></div>
+</div></section>
+<div class="hub-disclaimer">District II events, announcements, and participation opportunities are subject to confirmation and applicable association approval.</div>
+</main>
+<footer aria-label="NCPA District II footer" class="footer"><div class="wrap footer-main">
+<div class="footer-brand"><a class="approved-footer-logo" href="index.html#home" aria-label="NCPA District II — return to homepage"><img src="ncpa-balanced-logo.webp" width="1940" height="636" alt="NCPA — North Carolina Paralegal Association — District II" loading="lazy" decoding="async"></a><p>Serving paralegals across nine counties in north-central North Carolina: Durham, Franklin, Granville, Johnston, Orange, Person, Vance, Wake, and Warren.</p></div>
+<div class="footer-col"><h3>Association</h3><a href="https://www.ncparalegal.org/about-us" rel="noopener noreferrer" target="_blank">About NCPA</a><a href="director.html">District II Leadership</a><a href="index.html#mission">Mission &amp; Values</a><a href="https://www.ncparalegal.org/" rel="noopener noreferrer" target="_blank">Governance</a></div>
+<div class="footer-col"><h3>Membership</h3><a href="members.html">Member Hub</a><a href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Join NCPA</a><a href="#membership">Member Benefits</a><a href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Membership Tiers</a><a href="https://www.ncparalegal.org/join-us" rel="noopener noreferrer" target="_blank">Renew Membership</a></div>
+<div class="footer-col"><h3>Events</h3><a href="events.html">Upcoming Events</a><a href="https://www.ncparalegal.org/education" rel="noopener noreferrer" target="_blank">CPE Programs</a><a href="events.html">Chapter Meetings</a></div>
+<div class="footer-col"><h3>Resources</h3><a href="resources.html">Professional Resource Center</a><a href="https://www.ncparalegal.org/education" rel="noopener noreferrer" target="_blank">CPE Resources</a><a href="https://www.ncparalegal.org/publications-archive" rel="noopener noreferrer" target="_blank">Publications</a><a href="https://www.ncparalegal.org/contact-us" rel="noopener noreferrer" target="_blank">Contact Us</a></div>
+</div><div class="wrap footer-motto">Educate　|　Elevate　|　Engage　|　Advocate　|　Advance</div>
+<div class="wrap footer-bottom"><span>© <span id="copyright-year">2026</span> North Carolina Paralegal Association, District II. All Rights Reserved.</span><span>District information website · <a href="https://www.ncparalegal.org/" rel="noopener noreferrer" target="_blank">Parent Association</a></span></div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+const counties=["Durham","Franklin","Granville","Johnston","Orange","Person","Vance","Wake","Warren"];
+const buttons=Array.from(document.querySelectorAll(".hub-county-btn"));
+const name=document.getElementById("hub-county-name"),description=document.getElementById("hub-county-description");
+const explore=document.getElementById("hub-county-link"),suggest=document.getElementById("hub-suggest-link"),events=document.getElementById("hub-events-link");
+function update(county,changeUrl){
+if(!counties.includes(county))return;
+name.textContent=county+" County";
+description.textContent="Find your professional community in "+county+" County. Explore the county spotlight and participate in District II opportunities.";
+explore.textContent="Explore "+county+" County ↗";
+explore.href="county.html?county="+encodeURIComponent(county);
+suggest.href="index.html?suggestCounty="+encodeURIComponent(county)+"#contact-us";
+events.href="events.html?county="+encodeURIComponent(county);
+buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.county===county)));
+if(changeUrl){const u=new URL(location.href);u.searchParams.set("county",county);history.replaceState(null,"",u);}
+}
+buttons.forEach(b=>b.addEventListener("click",()=>update(b.dataset.county,true)));
+const query=new URLSearchParams(location.search).get("county");
+update(counties.includes(query)?query:"Durham",false);
+const toggle=document.getElementById("mobile-menu"),nav=document.getElementById("main-navigation");
+if(toggle&&nav){
+toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");}));
+}
+const copy=document.getElementById("hub-copy"),status=document.getElementById("hub-copy-status");
+if(copy)copy.addEventListener("click",async()=>{
+const u="https://tinamarie777.github.io/ncpadistrict2/members.html";
+try{
+if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(u);
+else{const input=document.createElement("textarea");input.value=u;input.style.position="fixed";input.style.left="-9999px";document.body.appendChild(input);input.select();const success=document.execCommand("copy");input.remove();if(!success)throw Error("Copy unsupported");}
+status.textContent="Link copied. Ready to share.";
+}catch(e){status.textContent="Copy this link: "+u;}
+});
+const year=document.getElementById("copyright-year");if(year)year.textContent=new Date().getFullYear();
+})();
+</script>
+</body></html>
