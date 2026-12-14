@@ -541,7 +541,7 @@ nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classLi
 }
 const copy=document.getElementById("hub-copy"),status=document.getElementById("hub-copy-status");
 if(copy)copy.addEventListener("click",async()=>{
-const u="https://tinamarie777.github.io/ncpadistrict2/members.html";
+const u="https://www.ncpadistrict2.org/members.html";
 try{
 if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(u);
 else{const input=document.createElement("textarea");input.value=u;input.style.position="fixed";input.style.left="-9999px";document.body.appendChild(input);input.select();const success=document.execCommand("copy");input.remove();if(!success)throw Error("Copy unsupported");}
